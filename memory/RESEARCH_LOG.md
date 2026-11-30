@@ -1,5 +1,111 @@
 # Research Log
 
+## Session: Pre-Market Routine (2026-11-30)
+
+**Market Status:** Pre-market. Market opens 9:30 AM ET. Today is Monday November 30, 2026.
+**Note:** 7-month gap since last session (April 23, 2026). CRONs expired. All GTC stop-losses expired July 22, 2026 — positions currently UNPROTECTED.
+
+### Macro Context
+
+#### VIX (Regime Signal)
+- **VIX: ~23.4–23.8** (Nov 30 reading from CBOE/options briefing)
+- Volatility curve flattening per options desk
+- Down from ~28.29 Wednesday, Nov 25 (holiday week spike)
+- Verdict: **LATE CYCLE** (20–25 range) — but recovering direction after major AI selloff
+
+#### S&P 500 / Futures
+- **S&P 500: ~7,297** (last close estimate)
+- **Futures: +0.15% to +0.5% pre-market** (Reuters: "AI trade steadies after volatile run")
+- S&P had been at ~7,137.90 on April 23 → now ~7,297 = +2.2% over 7 months
+- Context: Market was at record highs in early October (est. 7,500+), then pulled back sharply on Nov 5 AI selloff
+
+#### AI Market Selloff (Nov 5, 2026 — MAJOR EVENT)
+- **Worst day since June:** Nasdaq 100 lost $2.5T in value on Nov 5
+- **Philadelphia SE Semiconductor Index: -12.25%** in a single session
+- **Drivers:** Doubts about ROI on AI spending; Big Tech planning $600B+ in AI infrastructure
+- **Democrats' midterm victory** seen as risk to AI deregulation/expansion
+- **Aggressive institutional de-leveraging** by hedge funds
+- **Nvidia Q3 results** failed to quell fears (AI valuation concerns deepened)
+- After-hours **recovery in progress**: Micron +4%, Nasdaq futures +1% on Nov 30 pre-market
+- Remains **~25% higher YTD** for semiconductor index despite the Nov 5 crash
+
+#### Iran / Hormuz (Updated)
+- **Strait of Hormuz: Still disrupted** — mine claims reported Nov 26–27 on tankers
+- **Oil prices:** Brent ~$90–96 (lower than April peak of $105–106, demand concerns offset supply disruption)
+- **WTI:** ~$84–86
+- One Al Jazeera article noted oil had been above $100 for extended period but has now moderated
+- **Diplomatic progress:** Some signs of potential negotiations easing immediate concerns
+- **Houthis (Yemen):** Hit Saudi Arabia's largest oil refinery — additional supply risk
+- **Bearish offset:** Global supply glut fears persist despite Hormuz closure; oversupply capping gains
+- Technical: XLE Nov 11 — bearish 10-day MA crossed below 50-day MA (warning sign)
+
+#### Fed / Macro
+- **Fed Chair: Kevin Warsh** (replaced Powell in May 2026)
+- **Current rate:** ~3.50–3.75% range (last cut Dec 2025 to 3.50–3.75%)
+- **Mode: "Wait and see"** — Warsh signaled caution; rate cuts on pause
+- **December 2026 FOMC:** Upcoming; market pricing mixed (some cuts, some holds)
+- **Labor context:** Sep 2026 NFP preview cited only +55K jobs (slowdown signal)
+- **This week:** NFP (Non-Farm Payrolls) due Friday December 4 — major catalyst
+- Unemployment trending toward 4.1–4.3% range per latest previews
+
+#### Earnings This Week
+- **Marvell (MRVL): Dec 1 AH** — custom AI chips, data center demand signal
+- **Salesforce (CRM): Dec 2 AH** — EPS $3.43E, Rev $11.46BE — AI monetization test
+- **Snowflake (SNOW): Dec 2 AH** — EPS $0.60E, Rev $1.65BE — cloud/data signal
+- **Kroger (KR): Dec 3 BMO** — consumer health gauge
+- **Dollar General (DG): Dec 3 BMO** — consumer staples
+
+### Position Status (ESTIMATED — Alpaca API blocked by proxy)
+All 3 positions still open (stops at -7% from entry expired July 22, 2026 — UNPROTECTED).
+
+| Symbol | Entry | Est. Current | Est. P&L | Stop (EXPIRED) | Action Needed |
+|--------|-------|-------------|----------|----------------|---------------|
+| XLV | $146.73 | ~$183–186 | ~+$1,730 (+25%) | $136.46 (EXPIRED) | New stop @$170 |
+| XLE | $56.42 | ~$63–65 | ~+$850 (+13%) | $52.47 (EXPIRED) | New stop @$59 |
+| GLD | $435.66 | ~$460–465 | ~+$340 (+6%) | $405.17 (EXPIRED) | New stop @$428 |
+
+**XLV price basis:** Fox Business Nov 4, 2026 close $189.67; Schwab Oct 22 close $181.30; ATH hit October 2026.
+**XLE price basis:** State Street NAV Nov 12 $64.29; Nov 11 bearish MA crossover signal.
+**GLD price basis:** Yahoo UK shows ~$462.62 (undated); gold bull market confirmed by Zacks "comfortably outperforms YTD."
+
+### Regime Assessment: **LATE CYCLE → early Recovery transition**
+
+| Signal | Value | Verdict |
+|--------|-------|---------|
+| VIX | 23.4–23.8 | Late Cycle (20–25) |
+| S&P direction | Recovering, futures +0.5% | Recovery lean |
+| Oil / Hormuz | Brent $90–96 | Moderate stress (lower than April peak) |
+| AI trade | Post-crash stabilizing | Transition signal |
+| Fed | "Wait and see" | Late Cycle / cautious |
+| Futures direction | +0.15–0.5% | Recovery lean |
+
+**Verdict: LATE CYCLE, early-Recovery lean.** VIX above 20 = still Late Cycle. But the direction of VIX (falling from 28 Wednesday to 23.5 today), recovering futures, and AI trade stabilizing = Recovery conditions building.
+
+**Strategy implication:** Value ↑, Quality ↑, Momentum starting to recover. No aggressive momentum chasing yet — wait for NFP and this week's AI earnings.
+
+### Trade Plan for Today
+
+**URGENT — Place new stop-losses (manual execution required, Alpaca REST API blocked):**
+1. SELL STOP XLV 47 shares @ $170.00 (GTC) — locks in ~15% profit floor
+2. SELL STOP XLE 124 shares @ $59.00 (GTC) — locks in ~5% profit floor
+3. SELL STOP GLD 13 shares @ $428.00 (GTC) — just below cost basis, limits downside
+
+**New positions — HOLD pending this week's catalysts:**
+- Wait for Marvell earnings Dec 1 → if beat with strong AI demand, consider QQQ/XLK add
+- Wait for NFP Friday Dec 4 → if strong jobs → Fed stays on hold, tech recovers; if weak → rate cut = bullish
+- Monitor Salesforce/Snowflake Dec 2 → enterprise AI monetization test
+
+**Cash position: $80,000 (80%) — still significantly underdeployed in potential Recovery regime.**
+Recommend: If VIX breaks below 20 by end of week → add 15-20% in momentum/tech (QQQ or XLK)
+
+### Key Risks
+1. AI selloff not over — another leg down possible if Dec earnings disappoint
+2. NFP surprisingly weak → recession fears → VIX spike back to Stress territory
+3. Hormuz mine claims escalating → oil spike → inflationary pressure on tech
+4. Fed Warsh more hawkish than expected → rate hike possibility
+
+---
+
 ## Session: Market Close Routine (2026-04-23)
 
 **Market Status:** Closed (4:00 PM ET 4/23)
