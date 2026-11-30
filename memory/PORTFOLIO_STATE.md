@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Last Updated:** 2026-04-23 Market Close Routine (Session 2)
+**Last Updated:** 2026-11-30 Pre-Market Routine
 
 ## Account Overview
 - Account Type: Paper Trading
@@ -14,98 +14,80 @@
 - Alpaca API Key: PK7CLPEOIIEKMEVPNWEF4GPL22
 - Alpaca Paper: true
 
-## Open Positions
-| Symbol | Side | Qty | Entry Price | Current Price | Unrealized P&L | P&L % | Cost Basis | Market Value |
-|--------|------|-----|-------------|---------------|----------------|-------|------------|--------------|
-| XLV | LONG | 47.707 | $146.73 | $146.38 | -$16.59 | -0.24% | $7,000.00 | $6,983.41 |
-| XLE | LONG | 124.076 | $56.42 | $56.72 | +$37.56 | +0.54% | $7,000.03 | $7,037.59 |
-| GLD | LONG | 13.772 | $435.66 | $433.43 | -$30.77 | -0.51% | $6,000.00 | $5,969.23 |
+## Open Positions (ESTIMATED — Alpaca REST API blocked by proxy on 11/30)
+| Symbol | Side | Qty | Entry Price | Est. Current | Est. Unreal. P&L | P&L % | Cost Basis | Est. Market Value |
+|--------|------|-----|-------------|-------------|-----------------|-------|------------|-------------------|
+| XLV | LONG | 47.707 | $146.73 | ~$184.00 | ~+$1,815 | ~+25.9% | $7,000.00 | ~$8,778 |
+| XLE | LONG | 124.076 | $56.42 | ~$64.00 | ~+$944 | ~+13.5% | $7,000.03 | ~$7,941 |
+| GLD | LONG | 13.772 | $435.66 | ~$462.00 | ~+$363 | ~+6.1% | $6,000.00 | ~$6,363 |
 
-**Total position value: $19,990.23. Cash: $80,000.**
-**Net unrealized P&L: -$9.80 (-0.01%)**
+**Est. total position value: ~$23,082. Cash: $80,000 (unchanged — no new trades since 4/23).**
+**Est. net unrealized P&L: ~+$3,122 (+3.1%)**
 
-### Stop-Loss Orders (SET — GTC, expire 7/22)
-| Symbol | Side | Qty | Type | Stop Price | Order ID | Distance |
-|--------|------|-----|------|-----------|----------|----------|
-| XLV | SELL | 47 | STOP | $136.46 | 71b7b3bf | -7.00% |
-| XLE | SELL | 124 | STOP | $52.47 | 63cbc6a9 | -7.00% |
-| GLD | SELL | 13 | STOP | $405.17 | f91b4932 | -6.97% |
+**Data sources:** XLV from Fox Business/Schwab Nov 2026 quotes; XLE from State Street NAV Nov 12; GLD from Yahoo UK quote (~$462).
+**CANNOT VERIFY until Alpaca API proxy unblock or MCP reconnection.**
 
-### Trailing Stops
-- None currently. Stop-losses block trailing stops on same shares.
-- Strategy: Cancel stop-loss, place trailing stop when position appreciates enough.
+### Stop-Loss Orders — ⚠️ ALL EXPIRED JULY 22, 2026
+| Symbol | Side | Qty | Type | Stop Price | Order ID | Status |
+|--------|------|-----|------|-----------|----------|--------|
+| XLV | SELL | 47 | STOP | $136.46 | 71b7b3bf | **EXPIRED** |
+| XLE | SELL | 124 | STOP | $52.47 | 63cbc6a9 | **EXPIRED** |
+| GLD | SELL | 13 | STOP | $405.17 | f91b4932 | **EXPIRED** |
+
+### NEW Stop-Loss Orders Needed (Manual Execution Required)
+| Symbol | Side | Qty | Type | Recommended Stop | Distance from Est. | Rationale |
+|--------|------|-----|------|-----------------|-------------------|-----------|
+| XLV | SELL | 47 | STOP | $170.00 | -7.6% from $184 | Lock in ~$1,100 profit floor |
+| XLE | SELL | 124 | STOP | $59.00 | -7.8% from $64 | Lock in ~$330 profit floor |
+| GLD | SELL | 13 | STOP | $428.00 | -7.4% from $462 | Near breakeven protection |
 
 ## Allocation
-- Cash: 80.0%
-- Equities: 20.0%
+- Cash: ~77.9% (est.)
+- Equities: ~22.1% (est.)
 - Options: 0%
 - Crypto: 0%
-- **Target in Risk-On: 40-50% equities (currently underdeployed)**
+- **Target in Late Cycle/Recovery: 30-40% equities — still underdeployed, but defensible**
 
-## Performance Tracking
+## Performance Tracking (Updated 11/30/2026)
 
-### Daily Returns
-| Date | Equity | Day P&L | Day P&L % | Cum P&L | S&P Day | S&P Cum | Alpha |
-|------|--------|---------|-----------|----------|---------|---------|-------|
-| 4/22 | $100,000* | -$6.90 | -0.007% | -$6.90 | -0.63% | -0.63% | +0.62% |
-| 4/23 | $99,988.99 | -$4.11 est | -0.004% | -$11.01 | +1.05% | +0.42% | -0.43% |
+### Returns — Estimated (no live Alpaca data)
+| Date | Est. Equity | Cum P&L | Cum P&L % | S&P Level | Alpha vs S&P |
+|------|-------------|---------|-----------|-----------|-------------|
+| 4/22 | $100,000 | -$6.90 | -0.007% | 7,064 | — |
+| 4/23 | $99,988.99 | -$11.01 | -0.011% | 7,137 | negative |
+| 11/30 (est) | ~$103,082 | ~+$3,082 | ~+3.1% | ~7,297 | see below |
 
-*Portfolio history API shows $100,000 for 4/15-4/21 (no positions), then $99,993.10 on 4/22 close.
+### Benchmark Comparison (11/30/2026 vs 4/22/2026)
+- S&P 500: 7,064 → ~7,297 = **+3.3%** since first trade
+- Portfolio (est): $100,000 → ~$103,082 = **~+3.1%**
+- **Alpha: ~-0.2%** — roughly tracking S&P but slight underperformance due to 80% cash drag
+- Note: S&P had record highs in Oct (~7,500+) before Nov AI selloff; portfolio missed that upside but also avoided the drawdown
 
-### Position P&L Detail
-| Symbol | Entry | Last Close | Entry→Close | Day Chg | Stop | Distance to Stop |
-|--------|-------|------------|-------------|---------|------|-------------------|
-| XLV | $146.73 | $146.38 | -$16.59 | 0.00% | $136.46 | -6.78% |
-| XLE | $56.42 | $56.72 | +$37.56 | +0.32% | $52.47 | -7.50% |
-| GLD | $435.66 | $433.43 | -$30.77 | -0.42% | $405.17 | -6.52% |
+## Market Context (2026-11-30 Pre-Market)
+- S&P 500: ~7,297 (est from futures data)
+- Nasdaq futures: +0.95% (AI trade steadying)
+- VIX: ~23.4–23.8 (Late Cycle, down from ~28 last Wed)
+- Oil: Brent ~$90–96, WTI ~$84–86
+- Regime: **LATE CYCLE → early Recovery transition**
 
-All positions well above stops. No exits triggered.
+### Key Context Since April 2026
+- S&P hit record highs in Oct 2026
+- Nov 5: AI crash — $2.5T wiped from Nasdaq 100 (-12.25% semis single session)
+- VIX spiked to ~28 during AI selloff, now recovering to ~23.5
+- Hormuz still disrupted but oil lower (demand concerns + partial supply recovery)
+- Fed Warsh replaced Powell (May 2026), "wait and see" mode
+- XLV hit all-time high in October 2026 → our position very profitable
 
-### Benchmark Comparison
-- S&P 500 YTD: +4.27%
-- Portfolio YTD: -0.011% (since first trade 4/22)
-- **Alpha: -4.28%** (significantly underperforming)
-- Primary cause: defensive positioning in Risk-On market + 80% cash drag
+## Infrastructure Status
 
-## Market Context (2026-04-23 Close)
-- S&P 500: 7,137.90 (+1.05%) — record close, 8th record of 2026
-- Nasdaq: 24,657.57 (+1.64%) — record close
-- Dow: 49,490.03 (+0.69%)
-- SPY: ~$711.21 (+1.01%)
-- VIX: ~17-18 (Risk-On territory, below 20 threshold)
-- 10Y yield: ~4.27%
-- Regime: **RISK-ON** — VIX < 20, ceasefire holding, tech leading
+### MCP Connectors
+| Server | Status | Last Verified |
+|--------|--------|---------------|
+| Alpaca | DISCONNECTED (MCP) / BLOCKED (REST proxy) | 2026-11-30 |
+| Gmail | CONNECTED | 2026-11-30 |
 
-### Sector Performance Today
-- Info Tech: +2.31% (15 of last 16 sessions green)
-- Semiconductors: 11 consecutive winning sessions (record)
-- Energy (XLE): +1.20%
-- Healthcare (XLV): +0.32%
-- Gold (GLD): +1.32%
-
-### Oil (Hormuz Escalation)
-- WTI: ~$96.73 (+4.06%)
-- Brent: ~$105.63 (+3.62%)
-- Iran seized 2 ships, fired on 3 in Hormuz
-- Only 1 ship/day passing through (vs 130/day normal)
-- Diplomacy stalled: Iran won't talk until blockade lifted
-
-### After-Hours Earnings
-- Boeing (BA): Q1 beat significantly. Rev $22.22B vs $21.78B est, loss ($0.20) vs ($0.83) est. +5.53%
-- IBM: Q1 beat but -6-7% AH on decelerating growth, AI disruption fears
-- GE Vernova: +13.75% (best S&P, raised revenue forecast)
-- Micron: +8.48% (AI memory demand, record close)
-- United Airlines: -5.58% (jet fuel costs from Hormuz)
-
-## Key Assessment
-**Portfolio lagging S&P significantly.** Defensive positioning in Risk-On = opportunity cost.
-- XLV flat (+0.32%) vs tech +2.31% = wrong sector for this regime
-- XLE working (+0.54%) = Hormuz/oil thesis correct
-- GLD underwater (-0.51%) = entry was near peak, gold bid still present
-- 80% cash drag = missing most of S&P rally
-
-**Regime is Risk-On. Strategy says increase Momentum, reduce Low Vol.**
-Consider: adding XLK/QQQ for momentum exposure, maintaining XLE (oil tailwind).
+### CRON Jobs — ALL EXPIRED (session-only)
+Previous CRONs died when April session ended. Need new CRON setup.
 
 ## Infrastructure Status
 

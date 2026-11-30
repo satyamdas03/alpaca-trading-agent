@@ -58,6 +58,38 @@
 
 ---
 
+---
+
+## 2026-11-30 Pre-Market: Stop-Loss Replacement Orders (MANUAL EXECUTION REQUIRED)
+
+**Context:** All GTC stop-loss orders expired July 22, 2026 (they were set with 7/22 expiry). Positions currently UNPROTECTED. Alpaca REST API blocked by proxy; Alpaca MCP disconnected. Orders must be placed manually in Alpaca paper trading UI.
+
+### Orders to Place Now
+| # | Symbol | Side | Qty | Type | Recommended Stop | Rationale |
+|---|--------|------|-----|------|-----------------|-----------|
+| 7 | XLV | SELL | 47 | STOP GTC | $170.00 | -7.6% from est. $184; locks in ~$1,100 profit floor |
+| 8 | XLE | SELL | 124 | STOP GTC | $59.00 | -7.8% from est. $64; locks in ~$330 profit floor |
+| 9 | GLD | SELL | 13 | STOP GTC | $428.00 | -7.4% from est. $462; near-breakeven protection |
+
+**Set expiry as GTC (Good Till Cancelled) or at least 90-day expiry to avoid repeat of this situation.**
+
+### Regime Assessment: LATE CYCLE → early Recovery
+No new trades today. Waiting for:
+1. NFP (Friday Dec 4) — if strong/neutral → tech add candidate
+2. Marvell Dec 1 AH earnings — AI chip demand signal
+3. Salesforce/Snowflake Dec 2 AH — AI monetization signal
+4. VIX break below 20 → trigger to add tech momentum (QQQ/XLK)
+
+### Watchlist for Potential New Trades (Post-NFP)
+| Symbol | Thesis | Signal Type | Entry Trigger |
+|--------|--------|------------|---------------|
+| QQQ | AI recovery, Nasdaq bounce | Momentum | VIX < 20 sustained |
+| XLK | Tech sector rotation back in | Momentum | VIX < 20 sustained |
+| Marvell (MRVL) | Custom AI chips, data center | Momentum+Quality | Beat + strong guidance Dec 1 |
+| GE Vernova (GEV) | AI power grid buildout | Quality+Growth | Pullback to support |
+
+---
+
 ## Position Performance Summary (4/23 Close)
 
 | Symbol | Entry | Current | Total P&L | Day P&L | Stop | Distance to Stop |

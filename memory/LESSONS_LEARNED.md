@@ -46,6 +46,20 @@
 
 ---
 
+## Session: 2026-11-30 (Pre-Market — 7-Month Gap)
+
+19. **GTC stop-losses can and do expire.** Our stops were set with "expire 7/22" and they did. 7+ months of unprotected positions. Always set stops with 180-day or perpetual expiry. Check stop status at every session.
+
+20. **Session-only CRONs die silently.** The scheduling CRONs from April session expired without notice. No routine ran for 7 months. For persistent scheduling, use a durable trigger system (cloud cron, GitHub Actions, etc.), not session-only CRONs.
+
+21. **Defensive positioning can outperform in certain regimes.** XLV (healthcare) hit all-time high in October 2026 (+26% from entry), GLD up ~6%, XLE up ~13%. Our April "Stress" regime positioning actually worked well by November because the market didn't go Risk-On linearly — it had the Nov 5 AI crash. Defensive positions gave us downside protection.
+
+22. **AI regime shifts can happen fast.** April 2026: semiconductors 11-day streak. November 2026: $2.5T wipeout in one day (-12.25% PHLX semis). The AI trade can reverse without warning. Cash is protection.
+
+23. **Alpaca REST API is blocked by proxy in this cloud environment.** Only MCP or manually running from local machine works. Document this clearly: when MCP is disconnected, positions can still be managed manually via Alpaca paper trading UI at paper.alpaca.markets.
+
+24. **7 months without checking in = unacceptable.** Even with no active session, the owner should monitor positions quarterly at minimum. Need persistent monitoring mechanism.
+
 ## Rules
 - Document what worked and what didn't
 - Note any patterns observed across sessions
