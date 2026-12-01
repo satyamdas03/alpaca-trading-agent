@@ -46,6 +46,22 @@
 
 ---
 
+## Session: 2026-12-01 (Pre-Market Resume After Gap)
+
+19. **GTC stop-losses expire.** Orders were set GTC with an apparent July 22 expiry noted. Without active session management, risk controls lapse. ALWAYS set calendar reminders to refresh stop-losses, or use longer-dated GTC orders. 5-month gap = 5 months of unprotected positions.
+
+20. **Oil thesis can reverse fast despite thesis-confirming news.** Hormuz still closed on Dec 1 (Day 275) yet WTI fell 21% in November. Market pricing in hopeful political resolution after midterms even when physical reality unchanged. Geopolitical supply shocks can be overwhelmed by demand signals and sentiment. Never conflate the thesis with the trade outcome.
+
+21. **GLD was a regime trade, not a long-term hold.** Gold peaked Jan 29 at $495.90 (up 14% from entry), then crashed to $333 by Nov 23 (down 32.8% from peak). We should have taken profit at peak or switched to trailing stop once up 14%. Safe-haven thesis held in Stress, but regime shifted and we didn't exit.
+
+22. **A multi-month gap without monitoring is unacceptable.** CRON jobs are session-only and died. Without active routine firing, the agent went dark for 5 months. Persistent external scheduling is essential — Windows Task Scheduler, cloud triggers, or at minimum a watchdog that emails if no routine fires within 48 hours.
+
+23. **Fed hiking cycle changes sector rotation.** April 2026: Risk-On, momentum/tech leading. December 2026: Late Cycle, Fed at 3.75-4%, hiking. Healthcare (XLV) is now the right play — was wrong in April (Risk-On), right in December (Late Cycle). Financial sector (XLF) benefits directly from rate hikes.
+
+24. **Late Cycle requires higher cash buffer and shorter holding periods.** In Risk-On, deploy 40-50%. In Late Cycle, 30-40% max, with wider diversification. Concentration in 3 positions across 20% cash deployment was reasonable but position management lapsed.
+
+25. **Nvidia is a bellwether for AI regime.** Nvidia -25% in November then +20% in one week. When the AI trade breaks, everything breaks together. Jensen Huang's congressional testimony is the kind of binary event that can reset the AI narrative for months.
+
 ## Rules
 - Document what worked and what didn't
 - Note any patterns observed across sessions
