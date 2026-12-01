@@ -69,6 +69,134 @@ Regime is Risk-On (VIX < 20). Strategy says: increase Momentum, reduce Low Vol.
 
 ---
 
+## Session: Pre-Market Routine (2026-12-01) — RESUMED AFTER GAP
+
+**Market Status:** Pre-Market (opens 9:30 AM ET 12/1/2026)
+**Last Active:** 2026-04-23. Major gap — regime has shifted significantly.
+
+---
+
+### REGIME ASSESSMENT: LATE CYCLE (confirmed)
+
+| Signal | Value | Interpretation |
+|--------|-------|----------------|
+| VIX | ~22 (21.96-23.81 range) | Late Cycle (20-25 band) |
+| S&P 500 (Nov 30 close) | 7,344.73 | Below ATH, -3.1% November |
+| S&P 500 YTD | ~+7.3% | Still positive but losing ground |
+| Nasdaq November | -3.8% | Worst November since 2008 |
+| Fed policy | 95% prob +25bps Dec 9 | HIKING — Late Cycle signal |
+| Inflation (Oct CPI) | 3.8% | Sticky, well above 2% target |
+| Core PCE (Oct) | 3.3% | Above target |
+| Oil WTI | ~$83 (-21% in November) | Demand concerns dominate |
+| Brent (Feb contract) | ~$91 | Contract rollover effect |
+
+**Regime: LATE CYCLE.** VIX ~22, Fed hiking, S&P below ATH. November was worst month since 2008 for tech. Classic late-cycle setup: inflation sticky, Fed tightening, growth slowing.
+
+---
+
+### IRAN/HORMUZ — Day 275, Still Closed
+
+**Critical update since April 23:**
+- **June ceasefire COLLAPSED** on July 8 — IRGC resumed commercial vessel attacks
+- **Hormuz STILL CLOSED** as of Day 275 (Dec 1, 2026)
+- **New tactic:** IRGC Navy now deploying mines in the strait; 3 tankers hit mines near northern Omani coast
+- **US response:** Destroyed an IRGC sea drone attempting mine-laying operations
+- **Diplomacy:** Pakistan-brokered US-Iran MOU (June) implied Hormuz reopening but produced no actual reopening
+- **Oil paradox:** Despite Hormuz still closed, oil CRASHED 21% in November (WTI $96→$83). Reason: Post-midterm elections (Nov 4) markets priced in diplomatic deal that hasn't materialized. Demand weakness + OPEC+ supply debate also weighing.
+- **Oil today:** WTI $83.06 (+rebounding on mine attacks), Brent $91.07 (Feb contract). Rebounding today as mine threats resurface.
+
+---
+
+### OVERNIGHT FUTURES (Dec 1 Pre-Market)
+
+| Index | Futures Change | Signal |
+|-------|---------------|--------|
+| S&P 500 | +0.3% to +0.7% | Cautious bounce after Nov rout |
+| Nasdaq-100 | +0.6% to +1.0% | AI stocks stabilizing |
+| Dow | +0.1% to +0.2% | Range-bound |
+
+**Key driver today:** Nvidia CEO Jensen Huang testifying before House committees (closed-door, 9 AM ET). Focus: AI chip export controls compliance. Alleged affair with suspected Chinese spy was disclosed. Senate Banking hearing Thursday. This is a binary event for AI/chip stocks.
+
+---
+
+### S&P 500 NOVEMBER 2026 DETAIL
+
+- **Monthly loss:** -3.1% (worst November since 2008)
+- **Path:** High of 7,688.62 (Nov 4) → Low 6,910.39 (Nov 20) → Close 7,344.73 (Nov 30, +0.65% on day)
+- **Best week of year:** Nov 23-27 (+Nvidia +20% that week alone)
+- **Tech damage:** Nvidia -25% month, Micron -22%, Sandisk -38%
+- **Breadth:** 273/503 S&P stocks rose despite index -3.1% — selloff concentrated in mega-cap tech
+- **Earnings:** 93% S&P 500 reported; 84% beat rate; blended EPS growth 32.9%
+- **YTD:** S&P 500 +7.3% (still positive despite brutal November)
+
+---
+
+### FED — FOMC DECEMBER 9 (KEY EVENT)
+
+- **Market odds:** 95-99% probability of +25bps hike Dec 9
+- **Current rate:** 3.75%–4.00% (target range)
+- **Post-hike rate:** 4.00%–4.25%
+- **Calendar:**
+  - Dec 4: November jobs report (NFP)
+  - Dec 9: FOMC decision + projections (new dot plot)
+  - Dec 10: November CPI
+- **Fed signals:** Governor Waller floated 50bps but markets pricing 25. Split Oct vote (Cook + Hammack voted for immediate hike then).
+- **Impact:** Rate hike + dot plot projections = key catalyst. High rates = headwind for growth/tech. Positive for financials/banks.
+
+---
+
+### POSITION STATUS ESTIMATES (Alpaca MCP unavailable — estimating from public data)
+
+**CRITICAL WARNING: Stop-loss orders placed April 23 were GTC with note "expire 7/22."**
+If these expired July 22, 2026 and no new stops were set, positions ran unmanaged for 5+ months.
+
+| Symbol | Entry | Stop Set | Stop Level | Current (est.) | Est. P&L |
+|--------|-------|----------|-----------|----------------|----------|
+| XLE | $56.42 | Apr 23 (exp 7/22?) | $52.47 | ~$62.22 (Nov 30 confirmed) | +$719.64 |
+| XLV | $146.73 | Apr 23 (exp 7/22?) | $136.46 | ~$170-175 (est. +20% YTD) | ~+$1,100 |
+| GLD | $435.66 | Apr 23 (exp 7/22?) | $405.17 | ~$333 (Nov 23 confirmed) | ~-$1,413 ⚠️ |
+
+**GLD ALERT:** Gold peaked at $495.90 on Jan 29, 2026. By Nov 23 it was $333.02 — down 32.8% from peak. If stop at $405.17 triggered before 7/22 expiry, 13 shares were sold at $405 for a ~$396 loss. If stop expired and position still open, loss is -$1,413 on the 13.772 shares.
+
+**URGENT ACTION NEEDED:** Verify actual position status in Alpaca. If GLD is still open, CLOSE IT.
+
+---
+
+### TODAY'S TRADE PLAN (Dec 1, 2026)
+
+**Step 1 — VERIFY POSITIONS (immediate)**
+Check Alpaca for actual current positions. GLD stop-loss situation is critical.
+
+**Step 2 — GLD (immediate if still open)**
+- If GLD still open at ~$333: SELL ALL. Loss ~$1,413 (-23.5%). No thesis remaining; gold in bear market.
+- If GLD stop was triggered: Note fill price in TRADE_LOG.
+
+**Step 3 — XLE (review)**
+- Original thesis: "Hormuz oil shock" at $99 WTI.
+- WTI now $83 (-16% from entry assumption). Hormuz still closed.
+- XLE still profitable (+$719) despite oil decline — energy companies benefiting from sustained $80+ oil.
+- NEW STOP: If held, tighten stop. XLE at $62.22, suggest stop at $57.80 (-7%). Previous stop $52.47 too wide.
+- DECISION: HOLD but tighten stop. Oil rebounding today on mine attacks.
+
+**Step 4 — XLV (review)**
+- Healthcare now the CORRECT sector for Late Cycle regime.
+- XLV YTD +22.87% — excellent performer.
+- DECISION: HOLD. Set new stop at $157.80 (est. -7% from est. current $170).
+
+**Step 5 — NEW POSITIONS (pending Alpaca verification)**
+- With FOMC Dec 9 as catalyst, maintain high cash buffer (60-70%)
+- Consider: XLF (financials) — benefits from rate hike, underowned
+- Monitor: Nvidia (NVDA) — testimony today is binary. If positive, tech bounce play.
+- Avoid: Long duration bonds (TLT) — Fed hiking, yield curve rising
+- Avoid: Speculative tech — high beta in Late Cycle
+
+**Step 6 — FOMC POSITIONING (plan for Dec 9)**
+- If Fed hikes 25bps + dovish dot plot → risk-on bounce, add XLK/QQQ
+- If Fed hikes 50bps or hawkish dot plot → risk-off, reduce equities, buy XLV/GLD
+- If Fed pauses (unexpected) → risk-on surge, deploy 20% more into SPY/QQQ
+
+---
+
 ## Session: Pre-Market Routine (2026-04-23)
 
 **Market Status:** Closed (opens 9:30 AM ET 4/23)

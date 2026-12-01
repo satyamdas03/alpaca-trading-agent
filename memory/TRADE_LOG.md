@@ -58,6 +58,64 @@
 
 ---
 
+---
+
+## Pre-Market Assessment (2026-12-01) — RESUMED AFTER GAP
+
+**Last session: 2026-04-23. Major gap. Regime shifted from Risk-On to Late Cycle.**
+
+### Regime Change Summary (Apr 23 → Dec 1)
+| Factor | Apr 23 | Dec 1 |
+|--------|--------|-------|
+| VIX | ~17-18 (Risk-On) | ~22 (Late Cycle) |
+| S&P 500 | 7,137.90 (record) | 7,344.73 (+2.9% from Apr 23) |
+| Oil WTI | $96.73 | $83.06 (-14%) |
+| Fed rate | Unknown/stable | 3.75-4.00%, hiking |
+| Inflation | Moderate | 3.8% CPI, sticky |
+| Hormuz | Active seizures | Still closed, Day 275, now mining |
+| AI stocks | Rising | Volatile (Nvidia -25% Nov, +20% last week) |
+
+### Position Status — MUST VERIFY IN ALPACA
+Orders from April 23 were GTC expiring 7/22/2026. These may have expired.
+
+| Symbol | Action Needed | Priority |
+|--------|--------------|----------|
+| GLD | SELL if still open (thesis broken, gold at $333 vs $435 entry) | URGENT |
+| XLE | Tighten stop to $57.86 (from expired $52.47) | HIGH |
+| XLV | Tighten stop to $157.80 (from expired $136.46) | HIGH |
+
+### Orders for Next Session with Alpaca Access
+
+**ORDER 1: GLD — SELL MARKET (if still open)**
+- Action: Sell all GLD shares (13 or 13.772)
+- Reason: Entry $435.66, current ~$333. Thesis was "safe haven in Stress." Regime now Late Cycle. Gold peaked Jan 29 at $495.90 (-32.8% since then). Stop may have expired in July.
+- If stop-loss at $405.17 was hit: document fill price and move on.
+- If still open at $333: take -23.5% loss ($1,413 on $6K). Cut losses.
+
+**ORDER 2: XLE — UPDATE STOP (if still open)**
+- Action: Cancel old stop (63cbc6a9 if still active), place new STOP GTC
+- New stop: $57.86 (-7% from Nov 30 close of $62.22)
+- Note: Oil down from $97 to $83 but XLE still profitable. Keep position, tighten risk.
+- Monitor: Hormuz mines driving oil rebound today. If WTI breaks $87, consider adding.
+
+**ORDER 3: XLV — UPDATE STOP (if still open)**
+- Action: Cancel old stop (71b7b3bf if still active), place new STOP GTC
+- New stop: ~$157.80 (estimate -7% from ~$170 current)
+- Note: Healthcare is CORRECT sector in Late Cycle. Hold.
+
+**ORDER 4: NEW POSITION — XLF (if cash available after above)**
+- Action: BUY XLF $7,000 notional
+- Rationale: Financials benefit directly from Fed rate hike Dec 9. Banks earn more on deposits, net interest margins widen. XLF underowned in current market.
+- Entry: Limit $45.00 (or market open)
+- Stop: -7% from entry
+- Size: $7,000 (7% of portfolio)
+- Signal: Fed hiking + VIX ~22 (Late Cycle) = financials outperform
+- Risk: If Fed pauses (unlikely, 95% hike priced) or recession fears spike, banks underperform
+
+**WAIT ON NVDA/AI PLAY:** Huang testimony today is binary event. Wait for outcome before entering any AI/chip position.
+
+---
+
 ## Position Performance Summary (4/23 Close)
 
 | Symbol | Entry | Current | Total P&L | Day P&L | Stop | Distance to Stop |
