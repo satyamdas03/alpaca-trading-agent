@@ -1,5 +1,109 @@
 # Research Log
 
+## Session: Pre-Market Routine (2026-12-02)
+
+**Market Status:** Pre-market (opens 9:30 AM ET 2026-12-02)
+**Note:** 7-month gap since last session (2026-04-23). Alpaca REST API blocked by proxy; account state unknown — using last known + market research.
+
+### Macro Summary (Dec 2, 2026)
+
+#### VIX
+- **Close (Dec 1):** ~19.61 (-10.87% on the day) — lowest close since Nov 12
+- **November peak:** ~35.89 (crisis-level stress in mid-November)
+- **Context:** VIX near 20 boundary — borderline Risk-On/Late Cycle
+
+#### S&P 500
+- **Dec 1 close:** 7,404.20 (+0.81%) — 3rd consecutive gain
+- **November:** -3.1% (worst month since 2008), 12% peak-to-trough correction
+- **YTD trend:** Recovered sharply in final week of November (+5.6% in one week)
+- **Dec 2 futures:** -0.17% to -0.3% (Nvidia scrutiny, yield pressure)
+
+#### Oil
+- **WTI:** ~$86-88 (EnergyNow: $87.70 morning)
+- **Brent:** ~$94-97 (FinScans Dec 2: $95.03)
+- **Driver:** Hormuz mine attacks escalating — WTI up ~$5 week-over-week
+
+#### Fed
+- **Dec 9 decision:** 90%+ probability of rate HIKE
+- **Current rate:** Top of range 4.00% (hiked in September)
+- **Core inflation:** 3.3% (PCE, above 2% target) — hawkish environment
+
+#### Iran/Hormuz (Dec 2026)
+- **Status:** CONFLICT ONGOING — ceasefire collapsed July 8, 2026
+- **Traffic:** 36.3 vessels/day (vs 130/day pre-war = 28% of normal)
+- **Dec 1 escalation:** IRGC claiming 2 oil tankers struck naval mines
+- **Non-compliance list:** 273 vessels added by Iran's Persian Gulf Strait Authority
+- **Diplomacy:** Stalled — Iran won't reopen until blockade lifted; Trump says "not looking for agreement"
+- **New tactic:** Iran expanding to target tugboats (Dec 1-2 news)
+- **US position:** Naval blockade maintained, US-facilitated transits at 36.3/day
+
+### Earnings (Dec 1 AH / Dec 2 AH)
+- **Marvell (MRVL):** Reported Dec 1 AH — reaction unknown
+- **Okta (OKTA):** -10.15% AH Dec 1 (earnings miss)
+- **MongoDB (MDB):** -7.32% AH Dec 1 (earnings miss)
+- **CrowdStrike:** Reported Dec 1 AH — reaction TBD
+- **Salesforce (CRM):** Reports Dec 2 AH — projected 11-12% revenue growth (incl. Informatica)
+- **Snowflake (SNOW):** Reports Dec 2 AH
+- **Dec 4:** November Jobs Report (8:30 AM ET) — major catalyst
+
+### Other News
+- **Nvidia (NVDA):** Jensen Huang testified before House committee; lawmakers scrutinizing AI chip exports. Chip stocks under pressure (Nasdaq futures -0.93%).
+- **Warren Buffett:** Stepped down as Berkshire chairman in September 2026, Greg Abel CEO. Dec 1 headlines reference "investors mourning Buffett" — exact context unclear.
+- **Berkshire Hathaway (BRK.B):** Watch for impact of Buffett succession.
+- **Trump:** "Most significant bipartisan victory" after permitting reform bill — potential energy/infrastructure catalyst.
+
+### Regime Assessment: **LATE CYCLE** (recovering from Stress)
+
+| Signal | Value | Interpretation |
+|--------|-------|---------------|
+| VIX | 19.61 (Dec 1) | Near boundary — borderline Late Cycle/Risk-On |
+| Fed | Hike expected Dec 9 | Tightening = Late Cycle |
+| Core CPI | 3.3% | Above target, hawkish |
+| S&P Nov | -3.1% (worst since 2008) | Correction completed |
+| Oil | WTI ~$87 | Elevated, Hormuz driven |
+| Hormuz | 28% normal traffic | Persistent disruption |
+| Tech | Okta -10%, MDB -7% | Sector rotation away from growth |
+
+**Previous regime (Apr 23):** Risk-On (VIX ~17-18)
+**Current regime:** LATE CYCLE (VIX ~20, Fed hiking, inflation elevated)
+**Implication:** Reduce Momentum weight, increase Value and Low Volatility
+
+### Position Status (Last Known — Verify ASAP)
+| Symbol | Entry | Last Known (Apr 23) | Est. Current | P&L Est | Stop Status |
+|--------|-------|---------------------|-------------|---------|-------------|
+| XLV | $146.73 | $146.38 | ~$181-189 | +23-29% est | EXPIRED 7/22 — MUST RESET |
+| XLE | $56.42 | $56.72 | ~$55-57 | -2% to 0% est | EXPIRED 7/22 — MUST RESET |
+| GLD | $435.66 | $433.43 | Unknown | Unknown | EXPIRED 7/22 — MUST RESET |
+
+**CRITICAL:** GTC stop orders expired July 22, 2026. Positions are unprotected. New stops must be placed immediately upon account access.
+
+### Trade Plan (Dec 2, 2026)
+
+**Priority 1 — RISK MANAGEMENT (immediate when Alpaca accessible):**
+1. Verify current positions and prices
+2. Place new stop-loss orders at -7% from current prices for XLV, XLE, GLD
+3. Consider taking profits on XLV if +25%+ (use trailing stop instead)
+
+**Priority 2 — NEW POSITION ANALYSIS:**
+- **WAIT for Dec 9 Fed decision** before adding risk
+- If Fed hikes + signals pause → potential shift to Risk-On → add QQQ or XLK
+- If Fed hikes + signals further hikes → stay defensive Late Cycle
+- Energy (XLE): Hormuz escalating, oil $87, holding thesis
+- Healthcare (XLV): Outperforming, good defensive in Late Cycle
+
+**Priority 3 — WATCHLIST:**
+- **BRK.B:** Buffett succession transition — quality play, now run by Greg Abel
+- **CRM (Salesforce):** Reports tonight — 11-12% growth, Informatica synergies; potential catalyst
+- **XLP (Consumer Staples):** Defensive sector in Late Cycle, adds diversification
+- **TLT (20Y Treasury):** Rate hike priced in; if Fed signals pause → bond rally
+
+**What to AVOID:**
+- High P/E tech (Nvidia scrutiny, Okta/MDB misses = sector weakness)
+- Momentum plays until Fed clarity (Dec 9)
+- New positions before Jobs Report (Dec 4)
+
+---
+
 ## Session: Market Close Routine (2026-04-23)
 
 **Market Status:** Closed (4:00 PM ET 4/23)

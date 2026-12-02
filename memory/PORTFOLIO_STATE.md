@@ -1,142 +1,88 @@
 # Portfolio State
 
-**Last Updated:** 2026-04-23 Market Close Routine (Session 2)
+**Last Updated:** 2026-12-02 Pre-Market Routine
 
-## Account Overview
+> **⚠️ WARNING:** 7-month gap since last session (Apr 23 → Dec 2). Alpaca REST API blocked by proxy in this session. Account state below reflects LAST KNOWN values from Apr 23 + estimated changes. Verify actual state at next API-accessible session.
+
+---
+
+## ⚠️ CRITICAL: STOP ORDERS EXPIRED
+
+GTC stop-loss orders on XLV/XLE/GLD had expiry 7/22/2026. These EXPIRED ~July 22. All positions have been UNPROTECTED since July 22. Set new stops immediately upon Alpaca access.
+
+---
+
+## Account Overview (Last Verified: 2026-04-23)
 - Account Type: Paper Trading
 - Account Number: PA3M6G5LMKMI
 - Starting Balance: $100,000.00
-- Current Cash: $80,000.00
-- Total Portfolio Value: $99,988.99
-- Buying Power: $179,988.99 (2x margin)
-- Equity: $99,988.99
-- Pattern Day Trader: No
-- Alpaca API Key: PK7CLPEOIIEKMEVPNWEF4GPL22
-- Alpaca Paper: true
+- Last Known Cash: $80,000.00
+- Last Known Portfolio Value: $99,988.99
+- **Current Value: UNKNOWN — API blocked Dec 2**
 
-## Open Positions
-| Symbol | Side | Qty | Entry Price | Current Price | Unrealized P&L | P&L % | Cost Basis | Market Value |
-|--------|------|-----|-------------|---------------|----------------|-------|------------|--------------|
-| XLV | LONG | 47.707 | $146.73 | $146.38 | -$16.59 | -0.24% | $7,000.00 | $6,983.41 |
-| XLE | LONG | 124.076 | $56.42 | $56.72 | +$37.56 | +0.54% | $7,000.03 | $7,037.59 |
-| GLD | LONG | 13.772 | $435.66 | $433.43 | -$30.77 | -0.51% | $6,000.00 | $5,969.23 |
+## Open Positions (Last Known + Estimates)
+| Symbol | Side | Qty | Entry Price | Last Known (4/23) | Est. Dec 2 | Est. P&L | Stop Status |
+|--------|------|-----|-------------|-------------------|-----------|---------|-------------|
+| XLV | LONG | 47.707 | $146.73 | $146.38 | ~$181-189 | +23-29% | EXPIRED 7/22 |
+| XLE | LONG | 124.076 | $56.42 | $56.72 | ~$55-57 | -2% to 0% | EXPIRED 7/22 |
+| GLD | LONG | 13.772 | $435.66 | $433.43 | Unknown | Unknown | EXPIRED 7/22 |
 
-**Total position value: $19,990.23. Cash: $80,000.**
-**Net unrealized P&L: -$9.80 (-0.01%)**
+### XLV Price Evidence
+- State Street NAV as of Nov 4, 2026: $189.65
+- Schwab close Oct 22: $181.30
+- Estimated Dec 2: ~$183-190
 
-### Stop-Loss Orders (SET — GTC, expire 7/22)
-| Symbol | Side | Qty | Type | Stop Price | Order ID | Distance |
-|--------|------|-----|------|-----------|----------|----------|
-| XLV | SELL | 47 | STOP | $136.46 | 71b7b3bf | -7.00% |
-| XLE | SELL | 124 | STOP | $52.47 | 63cbc6a9 | -7.00% |
-| GLD | SELL | 13 | STOP | $405.17 | f91b4932 | -6.97% |
+### XLE Price Evidence
+- Google Finance: ~$55-57 (undated, estimated current)
 
-### Trailing Stops
-- None currently. Stop-losses block trailing stops on same shares.
-- Strategy: Cancel stop-loss, place trailing stop when position appreciates enough.
+### GLD Price Notes
+- Gold elevated due to inflation (3.3% core) + geopolitical risk
+- Entry $435.66 was near April peak; likely higher now (~$450-480 est)
 
-## Allocation
-- Cash: 80.0%
-- Equities: 20.0%
+## Allocation (Estimated)
+- Cash: ~75-78% (est $75-78K)
+- Equities: ~22-25% (est $22-25K market value)
 - Options: 0%
 - Crypto: 0%
-- **Target in Risk-On: 40-50% equities (currently underdeployed)**
 
 ## Performance Tracking
 
-### Daily Returns
-| Date | Equity | Day P&L | Day P&L % | Cum P&L | S&P Day | S&P Cum | Alpha |
-|------|--------|---------|-----------|----------|---------|---------|-------|
-| 4/22 | $100,000* | -$6.90 | -0.007% | -$6.90 | -0.63% | -0.63% | +0.62% |
-| 4/23 | $99,988.99 | -$4.11 est | -0.004% | -$11.01 | +1.05% | +0.42% | -0.43% |
+### Historical Daily Returns (Verified)
+| Date | Equity | Day P&L | S&P Day | Alpha |
+|------|--------|---------|---------|-------|
+| 4/22 | $100,000 | -$6.90 | -0.63% | +0.62% |
+| 4/23 | $99,988.99 | -$11.01 est | +1.05% | -0.43% |
 
-*Portfolio history API shows $100,000 for 4/15-4/21 (no positions), then $99,993.10 on 4/22 close.
+### Estimated Performance Milestones
+- Last verified value: $99,988.99 (Apr 23)
+- S&P 500 Apr 23: 7,137.90
+- S&P 500 Dec 1: 7,404.20 → S&P up +3.73% since last session
+- **Portfolio performance since Apr 23: UNKNOWN** (positions not verified)
+- Rough estimate if XLV +25%, XLE flat, GLD +10% on $20K: +~$5-6K → ~$105K
+- S&P correction in November (worst since 2008): portfolio impact unknown
 
-### Position P&L Detail
-| Symbol | Entry | Last Close | Entry→Close | Day Chg | Stop | Distance to Stop |
-|--------|-------|------------|-------------|---------|------|-------------------|
-| XLV | $146.73 | $146.38 | -$16.59 | 0.00% | $136.46 | -6.78% |
-| XLE | $56.42 | $56.72 | +$37.56 | +0.32% | $52.47 | -7.50% |
-| GLD | $435.66 | $433.43 | -$30.77 | -0.42% | $405.17 | -6.52% |
-
-All positions well above stops. No exits triggered.
-
-### Benchmark Comparison
-- S&P 500 YTD: +4.27%
-- Portfolio YTD: -0.011% (since first trade 4/22)
-- **Alpha: -4.28%** (significantly underperforming)
-- Primary cause: defensive positioning in Risk-On market + 80% cash drag
-
-## Market Context (2026-04-23 Close)
-- S&P 500: 7,137.90 (+1.05%) — record close, 8th record of 2026
-- Nasdaq: 24,657.57 (+1.64%) — record close
-- Dow: 49,490.03 (+0.69%)
-- SPY: ~$711.21 (+1.01%)
-- VIX: ~17-18 (Risk-On territory, below 20 threshold)
-- 10Y yield: ~4.27%
-- Regime: **RISK-ON** — VIX < 20, ceasefire holding, tech leading
-
-### Sector Performance Today
-- Info Tech: +2.31% (15 of last 16 sessions green)
-- Semiconductors: 11 consecutive winning sessions (record)
-- Energy (XLE): +1.20%
-- Healthcare (XLV): +0.32%
-- Gold (GLD): +1.32%
-
-### Oil (Hormuz Escalation)
-- WTI: ~$96.73 (+4.06%)
-- Brent: ~$105.63 (+3.62%)
-- Iran seized 2 ships, fired on 3 in Hormuz
-- Only 1 ship/day passing through (vs 130/day normal)
-- Diplomacy stalled: Iran won't talk until blockade lifted
-
-### After-Hours Earnings
-- Boeing (BA): Q1 beat significantly. Rev $22.22B vs $21.78B est, loss ($0.20) vs ($0.83) est. +5.53%
-- IBM: Q1 beat but -6-7% AH on decelerating growth, AI disruption fears
-- GE Vernova: +13.75% (best S&P, raised revenue forecast)
-- Micron: +8.48% (AI memory demand, record close)
-- United Airlines: -5.58% (jet fuel costs from Hormuz)
-
-## Key Assessment
-**Portfolio lagging S&P significantly.** Defensive positioning in Risk-On = opportunity cost.
-- XLV flat (+0.32%) vs tech +2.31% = wrong sector for this regime
-- XLE working (+0.54%) = Hormuz/oil thesis correct
-- GLD underwater (-0.51%) = entry was near peak, gold bid still present
-- 80% cash drag = missing most of S&P rally
-
-**Regime is Risk-On. Strategy says increase Momentum, reduce Low Vol.**
-Consider: adding XLK/QQQ for momentum exposure, maintaining XLE (oil tailwind).
+## Current Market Context (2026-12-02 Pre-Market)
+- **S&P 500:** 7,404.20 (Dec 1 close, +0.81%, 3-day win streak)
+- **S&P 500 Futures:** -0.17% to -0.3% (Nvidia scrutiny, yield pressure)
+- **VIX:** ~19.61 (Dec 1 close, down from Nov peak of 35.89)
+- **10Y Yield:** ~4.27-4.35% est
+- **WTI:** ~$87
+- **Brent:** ~$95
+- **Regime: LATE CYCLE** (Fed hiking Dec 9, core inflation 3.3%, VIX near 20)
 
 ## Infrastructure Status
 
 ### MCP Connectors
 | Server | Status | Last Verified |
 |--------|--------|---------------|
-| Alpaca | DISCONNECTED (MCP) / WORKING (REST) | 2026-04-23 |
+| Alpaca | DISCONNECTED (MCP + REST blocked by proxy) | 2026-12-02 |
 | Gmail | CONNECTED | 2026-04-23 |
-| Google Calendar | CONNECTED | 2026-04-23 |
 
 ### API Keys
-- Alpaca API Key: PK7CLPEOIIEKMEVPNWEF4GPL22
-- Alpaca Secret: stored in docs/superpowers/plans (REST fallback working)
+- Alpaca API Key: stored in environment / docs/superpowers/plans (do not commit)
+- Alpaca Secret: stored in docs/superpowers/plans (do not commit to git)
 - Alpaca Paper: true
 
-### CRON Jobs (Session-Only, Expire 7 Days)
-| Routine | Schedule | Job ID | Next Fire |
-|---------|----------|--------|-----------|
-| Pre-Market | Weekdays 8:55 AM ET | 93231087 | 4/24 8:55 AM |
-| Midday | Weekdays 12:00 PM ET | b3f3cc68 | 4/24 12:00 PM |
-| Market Close | Weekdays 3:50 PM ET | 5a80a0f4 | 4/24 3:50 PM |
-| Weekly Review | Fridays 5:00 PM ET | edd3dac0 | 4/25 5:00 PM |
-
-**WARNING:** These CRONs are session-only. They die when Claude session ends and auto-expire after 7 days. For persistent scheduling, implement Windows Task Scheduler or cloud-based trigger.
-
-### Backtesting Engine
-- Phase 1: COMPLETE (46/46 tests passing)
-- Modules: data/cache, data/alpaca_fetcher, signals/quality, signals/momentum, signals/regime, strategy/bull_strategy, sizing/half-Kelly, backtest/walk-forward
-- Status: Ready for live validation
-
-### Self-Learning Roadmap
-- Saved in memory/SELF_LEARNING_ROADMAP.md
-- 5 phases: Feedback Loop → Strategy Evolution → ML Enhancement → Multi-Agent → Continuous Improvement
-- MVP: SQLite trade database with automated post-mortem
+### CRON Jobs
+- Previous CRONs from April 2026 ALL EXPIRED (7-day session-only)
+- Need to recreate scheduled routines in new session

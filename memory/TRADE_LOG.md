@@ -58,6 +58,37 @@
 
 ---
 
+## 2026-12-02 Pre-Market Trade Plan (Alpaca API Blocked — Manual Execution Required)
+
+**Regime:** LATE CYCLE (VIX 19.6, Fed hiking Dec 9, core CPI 3.3%, Hormuz ongoing)
+**Alpaca Status:** REST API blocked by proxy. Cannot execute directly.
+
+### Priority 1: Risk Management (Execute as soon as Alpaca is accessible)
+
+| # | Symbol | Action | Type | Qty | Stop Price | Rationale |
+|---|--------|--------|------|-----|-----------|-----------|
+| A | XLV | SELL STOP | GTC (1-yr expiry) | 47 | $171 est (-7% from ~$184) | Old stop expired 7/22. XLV est +25% — protect gains |
+| B | XLE | SELL STOP | GTC (1-yr expiry) | 124 | $52 est (-7% from ~$56) | Old stop expired 7/22. XLE roughly flat |
+| C | GLD | SELL STOP | GTC (1-yr expiry) | 13 | TBD | Old stop expired 7/22. Set at -7% from verified current price |
+
+**Note:** Stop prices are ESTIMATES. Use actual current prices from Alpaca to set exact -7% stops.
+
+### Priority 2: Hold — No New Positions Until Dec 9 Fed Decision
+
+| Catalyst | Date | Action If... |
+|---------|------|-------------|
+| Nov Jobs Report | Dec 4 | Strong jobs → Fed more hawkish → stay defensive. Weak jobs → Fed may pause → consider QQQ |
+| Fed Rate Decision | Dec 9 | Hike + pause signal → add QQQ/XLK. Hike + further hike signal → stay defensive |
+| CRM/SNOW Earnings | Dec 2 AH | Strong tech earnings → sentiment shift → watchlist XLK |
+
+### Priority 3: Watchlist (Post-Dec 9)
+- **QQQ/XLK:** Add if Fed pauses after Dec 9 hike + VIX holds below 18
+- **BRK.B:** Buffett succession transition — quality play, now Greg Abel CEO
+- **XLP:** Consumer staples for further defensive diversification
+- **XLE:** Maintain — oil thesis intact (Hormuz 28% capacity, WTI $87)
+
+---
+
 ## Position Performance Summary (4/23 Close)
 
 | Symbol | Entry | Current | Total P&L | Day P&L | Stop | Distance to Stop |

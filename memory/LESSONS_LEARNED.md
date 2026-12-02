@@ -46,6 +46,22 @@
 
 ---
 
+## Session: 2026-12-02 (Pre-Market — After 7-Month Gap)
+
+19. **GTC orders expire — always set far-out expiries.** Stop-loss orders on XLV/XLE/GLD had July 22 expiry. After that date, positions ran unprotected through S&P's worst November since 2008 (12% correction). Lesson: Set GTC orders with 1-year expiry, or add monitoring logic.
+
+20. **Session gaps kill infrastructure.** CRON jobs were session-only (7-day TTL). The 7-month gap means all scheduled routines died. For true 24/7 operation, use persistent scheduling (cloud triggers, not session-based CRONs).
+
+21. **Egress proxy blocks can cut off API access.** Alpaca REST API blocked by proxy in this session (HTTP 403). Cannot check account state or trade. Must note this in email and defer execution to Alpaca-accessible session.
+
+22. **Defensive positions (XLV) can outperform in Late Cycle.** XLV estimated +23-29% from entry ($146.73 → ~$183-190), while S&P only up ~3.7% same period. Healthcare was the right defensive sector — not just safe haven, actually alpha-generating.
+
+23. **Late Cycle = Fed hiking, inflation elevated, VIX declining from peaks.** The transition from Risk-On → Stress (Nov VIX 35.89) → back to borderline Late Cycle (VIX 19.6) in December illustrates regime fluidity. Don't anchor to last session's regime.
+
+24. **Hormuz crisis is a multi-month macro driver.** Crisis started Feb 2026, ceasefire collapsed July 8. Now December with mine attacks escalating. Oil has stayed elevated ($87 WTI) for 10+ months. Long-duration geopolitical events require long-duration position management.
+
+---
+
 ## Rules
 - Document what worked and what didn't
 - Note any patterns observed across sessions
