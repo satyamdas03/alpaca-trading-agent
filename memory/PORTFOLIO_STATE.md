@@ -79,7 +79,7 @@ GTC stop-loss orders on XLV/XLE/GLD had expiry 7/22/2026. These EXPIRED ~July 22
 | Gmail | CONNECTED | 2026-04-23 |
 
 ### API Keys
-- Alpaca API Key: PK7CLPEOIIEKMEVPNWEF4GPL22
+- Alpaca API Key: stored in environment / docs/superpowers/plans (do not commit)
 - Alpaca Secret: stored in docs/superpowers/plans (do not commit to git)
 - Alpaca Paper: true
 
