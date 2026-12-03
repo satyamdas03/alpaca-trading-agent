@@ -69,6 +69,147 @@ Regime is Risk-On (VIX < 20). Strategy says: increase Momentum, reduce Low Vol.
 
 ---
 
+## Session: Pre-Market Routine (2026-12-03)
+
+**Market Status:** Closed (opens 9:30 AM ET 2026-12-03, Thursday)
+
+### NOTE: 7-MONTH SESSION GAP
+Last session was 2026-04-23. This is the first session since then. Stop-loss orders (GTC, expire 7/22) **expired ~July 22, 2026**. Alpaca position status is UNKNOWN — must verify manually. All position state below is from last known data (April 2026).
+
+---
+
+### Regime Assessment: LATE CYCLE (leaning Stress)
+**VIX: ~18.38 (prior close, 4/22); pre-market futures contract at 19.68-21.13**
+- VIX rising pre-market, approaching 20-25 Late Cycle band
+- S&P 500 futures: **-0.46% to -1.16%** (most reliable estimate: ~-0.5% to -1.0%)
+- S&P 500 recent level: ~7,329–7,404
+
+**Regime factors pointing LATE CYCLE / Stress borderline:**
+| Factor | Value | Signal |
+|--------|-------|--------|
+| VIX | ~19.68-21.13 | Late Cycle (20-25 boundary) |
+| Fed Funds Rate | 3.75-4.0% (hold Oct 28) | Tight money, September hike = first since 2023 |
+| Fed Dec Hike Odds | ~83% (Dec 9-10 FOMC) | Tightening cycle re-engaged |
+| Dollar | 20-month high | Capital flight, risk-off |
+| 10Y Real Yields | 18-year high | Historically restrictive = headwind for equities |
+| Bitcoin | -11%+ (bear market) | Risk-off signal |
+| Gold | "Tops $3,700" (pre-market up) | Safe-haven bid active |
+| Iran/Hormuz | 3 transits/day vs 85/day | Persistent Stress catalyst |
+
+**VERDICT: LATE CYCLE** — VIX below 25, not full Stress, but financial conditions are tightest since pre-2008 (18yr high real yields). Oil headwind/tailwind and Fed hike next week are key risks.
+
+**Regime CHANGE from April 23:** April was RISK-ON (VIX ~17-18, ceasefire hope). Now LATE CYCLE (VIX rising, Fed hiking, Bitcoin bear market).
+
+---
+
+### Iran/Hormuz Update (Dec 3, 2026)
+*Crisis began ~February 28, 2026 (now ~9 months old)*
+
+- **Traffic:** Only 3 transits/day vs 85/day baseline (IMF PortWatch, Nov 29 data)
+- **Escalation:** IRGC claiming 3-4 tanker fires from naval mines in 24-hour period
+- **LNG tanker:** Struck by unknown projectile exiting Hormuz (UKMTO)
+- **US Military:** Has struck Iranian air defense missile sites and cruise missile launch pads along the strait
+- **Diplomacy:** Iran offered to reopen in 2 days if US meets conditions; talks stalled over access to Iran's Supreme Leader
+- **Oil:** Brent ~$95 (Dec 2 brief from straits.live) — down from ~$115 in late October
+  - October 28 peak: Brent $115.11, WTI $101.65
+  - Current: Brent ~$95 (-17% from October peak)
+- **US intel concern:** Reports suggest US forces may have sustained more damage around the strait than Pentagon has disclosed (Time)
+- **Source:** straits.live/briefs/2026-12-03, wikipedia.org/2026_Strait_of_Hormuz_crisis, cbsnews.com live updates
+
+---
+
+### Macro Context (Dec 3, 2026)
+- **Dollar:** 20-month high — tightening financial conditions globally
+- **10Y Real Yields:** 18-year high — extremely restrictive for equities/risk assets
+- **Private Payrolls (ADP):** Slightly below forecast today — Friday NFP is next big catalyst
+- **European stocks:** Gaining (+1 to +1.7%) — divergence from US weakness
+- **Fed:** Rates at 3.75-4.0% (held Oct 28, 10-2 vote; two dissenter wanted hike)
+  - September 2026: First hike since 2023 (+25bps)
+  - Dec 9-10 FOMC: 83% probability of +25bps hike (from Oct 28 FedWatch data)
+  - 3 rate hikes already fully priced in total
+- **Gold:** "Tops $3,700" pre-market — Barrick Mining rallying on gold strength
+  - **CRITICAL IMPLICATION for GLD:** Our GLD entry was $435.66 (≈ gold $4,350/oz in April). If gold is now $3,700, GLD ≈ $370 → position is -15% from entry. Stop expired July 22. **May be a large unrealized loser — verify immediately.**
+
+---
+
+### Key Earnings / Headlines (Dec 2-3, 2026)
+- **Salesforce (CRM):** Reported Dec 2 → **-10%** (weak earnings + guidance miss) — SaaS/tech under pressure
+- **Macy's (M):** **-15%** after weak guidance — consumer discretionary deteriorating
+- **Nvidia (NVDA):** CEO Jensen Huang testifying before Senate TODAY on chip export controls to China; acknowledged some chips diverted to China in closed-door sessions → **Tech sector headwind**
+- **Bitcoin:** **-11%+** overnight (bear market continues)
+- **Swingfolio pre-market summary:** "S&P futures -1.16% as bitcoin hits two-year low"
+- **Premarketdaily.com:** "Nvidia Senate hearing rattles futures, S&P 500 -0.46%"
+
+---
+
+### Sector Implications
+| Sector | Implication | Action |
+|--------|-------------|--------|
+| Technology (XLK) | Nvidia/China hearing + Salesforce -10% = headwind | AVOID new longs |
+| Energy (XLE) | Hormuz still at 3% capacity, Brent $95 (down from $115) | REVIEW existing position |
+| Healthcare (XLV) | Defensive in Late Cycle, relatively stable | HOLD |
+| Gold (GLD) | Topping $3,700 (up pre-market) but $3,700 < $4,350 April | CRITICAL REVIEW |
+| Consumer Staples (XLP) | Defensive, Late Cycle, low volatility | WATCHLIST candidate |
+| Utilities (XLU) | BUT: rates rising hurts utilities | AVOID |
+
+---
+
+### Trade Plan for December 3, 2026
+
+**PRIORITY 0 (IMMEDIATE): Verify Alpaca account status manually**
+- Login to paper.alpaca.markets
+- Check if XLV, XLE, GLD positions are still open
+- Check cash balance
+- Note: Stop orders expired July 22, 2026 — no downside protection has existed since then
+
+**Scenario A: Positions still open (likely given no forced liquidation)**
+1. **GLD** (if still open at ~$370 vs entry $435.66 = -15%): **CLOSE immediately at market open**
+   - Stop expired. Loss = ~-$975 on $6K position (-16%). Cut the loss.
+   - Signal: Safe-haven thesis partially intact (gold still bid) but entry was at multi-month high, gold fell 15%+
+   - Late Cycle factor shift = reduce Low Vol/Safe Haven, increase Value
+
+2. **XLE** (if still open at ~current XLE price, entry $56.42):
+   - Hormuz still closed → oil thesis partially intact
+   - But Brent DOWN from $115 (Oct) to $95 (Dec) = oil weakening despite Hormuz
+   - If XLE is up >10% from entry → tighten trailing stop, place GTC stop at -7% from current
+   - If XLE is down from entry → evaluate close
+
+3. **XLV** (if still open at ~entry $146.73):
+   - Healthcare is defensive, Late Cycle appropriate
+   - Set new stop-loss at -7% from current price
+   - Hold through FOMC meeting
+
+**Scenario B: All positions closed by stops (July 22 stop expiry)**
+- If stops triggered before July 22 → estimated recovery cash
+- Need to redeploy in Late Cycle positioning
+- Suggested: XLP (Consumer Staples) ~8-10K (defensive, Late Cycle)
+
+**New Position Candidates (Late Cycle/Stress):**
+1. **XLP (Consumer Staples ETF):** Defensive, low vol, works in Late Cycle. Avoids tech/energy volatility.
+   - DO NOT BUY until Alpaca account verified
+2. **GLD re-entry:** If gold continues rally above $3,800, possible momentum entry — but wait for confirmation
+3. **NO tech, NO crypto, NO cyclicals**
+
+---
+
+### Key Risks Today
+1. **Nvidia Senate testimony** → If committee signals aggressive chip export restrictions, semis/tech could drop significantly
+2. **Fed hike (Dec 9-10)** → Market likely pricing in already, but surprise hike commentary could spike VIX
+3. **Hormuz escalation** → US military casualties disclosure could shock market
+4. **NFP on Friday** → Strong jobs = more likely Fed hike = risk-off
+
+**Sources consulted:**
+- swingfolio.com/daily/us/2026-12-03/morning
+- premarketdaily.com/2026/12/03
+- tradingkey.com pre-market analysis Dec 3, 2026
+- straits.live/briefs/2026-12-02 and 2026-12-03
+- home.saxo market quick take Dec 3, 2026
+- federalreserve.gov, nationthailand.com (Oct 28 Fed hold)
+- time.com/article/2026/12/03 (Hormuz fighting)
+- cbsnews.com live updates (Hormuz mines)
+
+---
+
 ## Session: Pre-Market Routine (2026-04-23)
 
 **Market Status:** Closed (opens 9:30 AM ET 4/23)

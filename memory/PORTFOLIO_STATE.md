@@ -1,5 +1,29 @@
 # Portfolio State
 
+**Last Updated:** 2026-12-03 Pre-Market Routine
+
+## ⚠️ CRITICAL: 7-MONTH SESSION GAP — MANUAL VERIFICATION REQUIRED
+
+**Last session was 2026-04-23. Today is 2026-12-03. This is a 7-month gap.**
+
+**ACTIONS REQUIRED (login to paper.alpaca.markets):**
+1. Verify which positions are still open (XLV, XLE, GLD)
+2. Check current cash balance
+3. Set new stop-losses immediately (old stops expired July 22, 2026)
+4. Check if any orders are still pending
+
+**Stop-Loss Status:** ALL GTC STOP ORDERS EXPIRED ~July 22, 2026 (placed April 23, 90 days)
+- Order 71b7b3bf (XLV stop $136.46) — EXPIRED
+- Order 63cbc6a9 (XLE stop $52.47) — EXPIRED
+- Order f91b4932 (GLD stop $405.17) — EXPIRED
+
+**Current Position Estimates (if still open — UNVERIFIED):**
+- GLD: Entry $435.66 → Gold now ~$3,700 → GLD ~$370 → est. -$900 unrealized loss (-15%)
+- XLE: Entry $56.42 → Hormuz still closed but Brent down to $95 from $115 Oct peak
+- XLV: Entry $146.73 → Healthcare sector, stable
+
+---
+
 **Last Updated:** 2026-04-23 Market Close Routine (Session 2)
 
 ## Account Overview
