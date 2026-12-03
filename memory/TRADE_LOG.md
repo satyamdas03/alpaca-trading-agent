@@ -58,6 +58,26 @@
 
 ---
 
+## ⚠️ 7-MONTH GAP — POSITION STATUS UNKNOWN (Dec 3, 2026)
+
+**Stop orders expired ~July 22, 2026. No trade log entries from April 23 to December 3.**
+**Manual verification required at paper.alpaca.markets**
+
+**Estimated current P&L (if positions still open):**
+| Symbol | Entry | Est. Current | Est. P&L | Stop Status |
+|--------|-------|-------------|---------|-------------|
+| XLV | $146.73 | Unknown | Unknown | EXPIRED July 22 |
+| XLE | $56.42 | Unknown | Unknown | EXPIRED July 22 |
+| GLD | $435.66 | ~$370 est | ~-$900 est (-15%) | EXPIRED July 22 |
+
+**TODAY'S MANUAL ORDERS (if positions open):**
+Priority: Check Alpaca first, then execute.
+1. GLD: Consider CLOSE if still open — entry at cycle peak, gold down ~15%, no stop protection
+2. XLE: Set new stop-loss at -7% from CURRENT price (not entry)
+3. XLV: Set new stop-loss at -7% from CURRENT price (not entry)
+
+---
+
 ## Position Performance Summary (4/23 Close)
 
 | Symbol | Entry | Current | Total P&L | Day P&L | Stop | Distance to Stop |
