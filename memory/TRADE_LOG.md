@@ -67,3 +67,44 @@
 | GLD | $435.66 | $433.43 | -$30.77 | -0.42% | $405.17 | -6.52% |
 
 **All positions well above stops. No exits triggered.**
+
+---
+
+## 7-Month Gap Assessment (2026-12-07 Pre-Market)
+
+**Context:** No session ran between 4/23 and 12/7 (CRON jobs expired). Manual position check required.
+
+### Estimated Position Status (12/4 close data):
+
+| Symbol | Entry | Estimated 12/4 | Unrealized P&L | Notes |
+|--------|-------|----------------|----------------|-------|
+| XLE | $56.42 | ~$62.91 | **+$805 (+11.5%)** | WINNER — oil elevated all year from Hormuz |
+| GLD | $435.66 | ~$346.91 | **~-$1,221 (-20.4%)** | CRITICAL — Stop expired 7/22, may be open at big loss. 52-week high was $509.70, low $313.96. |
+| XLV | $146.73 | Unknown | Unknown | No price data found — verify immediately |
+
+### URGENT ORDERS (Manual Execution — Alpaca MCP unavailable):
+
+**ORDER A — SELL GLD if still open:**
+```
+Symbol: GLD
+Action: SELL
+Type: MARKET
+Qty: 13.772 shares (all)
+Reason: Stop expired July 22, price fell from $435.66 to ~$347, -20.4% loss. Well past -7% threshold.
+```
+
+**ORDER B — Replace XLE stop (old stop $52.47 expired July 22):**
+```
+Symbol: XLE
+Action: SELL
+Type: STOP (GTC)
+Qty: 124 shares
+Stop Price: $58.50
+Reason: Protect $2.08/share gain from entry of $56.42. New stop = -7% from ~$62.91.
+```
+
+**ORDER C — Verify/set XLV stop:**
+```
+Check XLV current price. Set stop at -7% from current if still holding.
+If XLV price < $136.46 (original stop) → SELL MARKET immediately.
+```

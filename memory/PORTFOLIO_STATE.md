@@ -1,6 +1,6 @@
 # Portfolio State
 
-**Last Updated:** 2026-04-23 Market Close Routine (Session 2)
+**Last Updated:** 2026-12-07 Pre-Market Routine (ESTIMATED — Alpaca MCP disconnected, verification required)
 
 ## Account Overview
 - Account Type: Paper Trading
@@ -14,26 +14,29 @@
 - Alpaca API Key: PK7CLPEOIIEKMEVPNWEF4GPL22
 - Alpaca Paper: true
 
-## Open Positions
-| Symbol | Side | Qty | Entry Price | Current Price | Unrealized P&L | P&L % | Cost Basis | Market Value |
-|--------|------|-----|-------------|---------------|----------------|-------|------------|--------------|
-| XLV | LONG | 47.707 | $146.73 | $146.38 | -$16.59 | -0.24% | $7,000.00 | $6,983.41 |
-| XLE | LONG | 124.076 | $56.42 | $56.72 | +$37.56 | +0.54% | $7,000.03 | $7,037.59 |
-| GLD | LONG | 13.772 | $435.66 | $433.43 | -$30.77 | -0.51% | $6,000.00 | $5,969.23 |
+## Open Positions (ESTIMATED — verify via Alpaca before trading)
 
-**Total position value: $19,990.23. Cash: $80,000.**
-**Net unrealized P&L: -$9.80 (-0.01%)**
+**WARNING: 7-month context gap (4/23 → 12/7). All GTC stops expired 7/22. GLD likely far below stop.**
 
-### Stop-Loss Orders (SET — GTC, expire 7/22)
-| Symbol | Side | Qty | Type | Stop Price | Order ID | Distance |
-|--------|------|-----|------|-----------|----------|----------|
-| XLV | SELL | 47 | STOP | $136.46 | 71b7b3bf | -7.00% |
-| XLE | SELL | 124 | STOP | $52.47 | 63cbc6a9 | -7.00% |
-| GLD | SELL | 13 | STOP | $405.17 | f91b4932 | -6.97% |
+| Symbol | Side | Qty | Entry Price | Est. 12/4 Price | Est. Unrealized P&L | Est. P&L % | Note |
+|--------|------|-----|-------------|-----------------|---------------------|------------|------|
+| XLV | LONG | 47.707 | $146.73 | UNKNOWN | UNKNOWN | UNKNOWN | Verify |
+| XLE | LONG | 124.076 | $56.42 | ~$62.91 | **~+$805** | **+11.5%** | WINNER — update stop |
+| GLD | LONG | 13.772 | $435.66 | ~$346.91 | **~-$1,221** | **-20.4%** | URGENT SELL if open |
 
-### Trailing Stops
-- None currently. Stop-losses block trailing stops on same shares.
-- Strategy: Cancel stop-loss, place trailing stop when position appreciates enough.
+**CRITICAL: GLD stop expired July 22, 2026. GLD fell to ~$346 vs stop $405. SELL IMMEDIATELY if open.**
+
+### Stop-Loss Orders — ALL EXPIRED (GTC expiry was 7/22/2026)
+| Symbol | Order ID | Stop Price | Status |
+|--------|----------|------------|--------|
+| XLV | 71b7b3bf | $136.46 | EXPIRED — verify/replace |
+| XLE | 63cbc6a9 | $52.47 | EXPIRED — replace with higher stop |
+| GLD | f91b4932 | $405.17 | EXPIRED — position may be open at -20% |
+
+### New Stop Orders Needed (after verification)
+- XLE: New stop at $58.50 (protects $2.08/share gain)
+- GLD: SELL if open
+- XLV: Set new stop at -7% from current price once verified
 
 ## Allocation
 - Cash: 80.0%
@@ -67,28 +70,26 @@ All positions well above stops. No exits triggered.
 - **Alpha: -4.28%** (significantly underperforming)
 - Primary cause: defensive positioning in Risk-On market + 80% cash drag
 
-## Market Context (2026-04-23 Close)
-- S&P 500: 7,137.90 (+1.05%) — record close, 8th record of 2026
-- Nasdaq: 24,657.57 (+1.64%) — record close
-- Dow: 49,490.03 (+0.69%)
-- SPY: ~$711.21 (+1.01%)
-- VIX: ~17-18 (Risk-On territory, below 20 threshold)
-- 10Y yield: ~4.27%
-- Regime: **RISK-ON** — VIX < 20, ceasefire holding, tech leading
+## Market Context (2026-12-07 Pre-Market)
+- S&P 500: 7,297.07 (-1.47% on 12/4) — tech selloff Friday (Nvidia, Tesla down)
+- Nasdaq: 24,186.78 (-2.37% on 12/4) — Nasdaq rolling over
+- Overnight futures: ES -0.5%, Dow +0.1%, Nasdaq -0.23%
+- VIX: 21.67 (12/4 close), pre-market ~22.13 — +17.39% spike Friday
+- 10Y yield: rising (supporting Fed hike expectation)
+- Regime: **LATE CYCLE** — VIX 20-25, Fed hiking, tech selling off, inflation 3.8%
 
-### Sector Performance Today
-- Info Tech: +2.31% (15 of last 16 sessions green)
-- Semiconductors: 11 consecutive winning sessions (record)
-- Energy (XLE): +1.20%
-- Healthcare (XLV): +0.32%
-- Gold (GLD): +1.32%
+### Key Macro
+- Fed: 95-96% probability +25bps hike Dec 9 → target 4.00–4.25%
+- PCE inflation: 3.8% YoY (3-year high as of October)
+- November CPI due Dec 10 — forecast 3.8–4.1%
+- Oil: WTI $83–84, Brent $91–93 (down from $96/$105 on 4/23)
 
-### Oil (Hormuz Escalation)
-- WTI: ~$96.73 (+4.06%)
-- Brent: ~$105.63 (+3.62%)
-- Iran seized 2 ships, fired on 3 in Hormuz
-- Only 1 ship/day passing through (vs 130/day normal)
-- Diplomacy stalled: Iran won't talk until blockade lifted
+### Iran / Strait of Hormuz — Day 281
+- 8% of normal traffic (6.4 ships/day vs 84.8 pre-crisis)
+- Islamabad Memorandum (June 17) briefly reopened, frayed within days
+- Iran's 7 conditions still unmet; diplomacy stalled
+- Five tankers recently hit/caught fire
+- CIA: Iran oil revenue running out by year-end — strategic patience working
 
 ### After-Hours Earnings
 - Boeing (BA): Q1 beat significantly. Rev $22.22B vs $21.78B est, loss ($0.20) vs ($0.83) est. +5.53%
