@@ -46,6 +46,20 @@
 
 ---
 
+## Session: 2026-12-07 (Pre-Market, 7-Month Gap Recovery)
+
+19. **GTC stop orders expire — paper trading risk.** Stop orders were set GTC expiring 7/22/2026. CRON jobs also expired. Result: GLD fell from $435 to $347 with no stop protection. CRITICAL LESSON: Always re-set stops at every session and confirm GTC order persistence.
+
+20. **CRON job session dependency is a single point of failure.** When the Claude session expired, all 4 CRON jobs died. The 7-month gap means no midday, market close, or weekly review ran. Persistent external schedulers (GitHub Actions, cloud triggers) are required for 24/7 operation.
+
+21. **Gold reversed violently from peaks.** GLD hit $509.70 (52-week high) sometime in 2026, then crashed to $313.96 low, now ~$347. We entered at $435 near the high. Geopolitical safe-haven bids are temporary — always use hard stops on "safe haven" positions.
+
+22. **Oil declining despite Hormuz still restricted.** WTI fell from $96 (4/23) to $83 (12/4) despite Strait still at 8% capacity. The market priced in the disruption; partial workarounds (Cape routing) + demand destruction from rate hikes offset supply shock. XLE still rose on accumulated earnings, not just oil price.
+
+23. **Fed pivot reversed — inflation entrenched by Hormuz.** Energy inflation from Hormuz + tariffs + AI spending pushed PCE to 3.8% by late 2026. Fed hiked in September and again in December. What looked like a rate-cut cycle in April became a hiking cycle. Inflation regime changes must reset the entire trading framework.
+
+24. **AVGO/semiconductor AI thesis is now the dominant momentum signal.** With Hormuz oil story maturing, AI chip demand (Broadcom, Nvidia) has become the key momentum driver. Must have AVGO on the watchlist as a bellwether.
+
 ## Rules
 - Document what worked and what didn't
 - Note any patterns observed across sessions

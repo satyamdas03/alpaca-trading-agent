@@ -1,5 +1,130 @@
 # Research Log
 
+## Session: Pre-Market Routine (2026-12-07)
+
+**Market Status:** Pre-Market (opens 9:30 AM ET 12/7/2026)
+**Context Gap:** Last session was 2026-04-23 — 7+ months of drift. Full regime re-assessment required.
+
+---
+
+### Macro Context
+
+**S&P 500 / Equities:**
+- S&P 500: 7,297.07 (-1.47% on 12/4) — tech-led selloff Friday
+- Nasdaq: 24,186.78 (-2.37% on 12/4) — Nvidia and Tesla led lower
+- Overnight futures (12/7 pre-market): ES -0.5%, Dow +0.1%, Nasdaq -0.23%
+- S&P is UP ~2.2% from 7,137.90 on 4/23 close but rolling over
+
+**VIX:**
+- **21.67** (12/4 close, up 17.39% from 18.46 prior close)
+- Pre-market estimate ~22.13
+- **Regime: LATE CYCLE** (VIX 20–25 band)
+- VIX spike = elevated nerves, not panic; but direction is toward Stress
+
+**Federal Reserve — MAJOR REGIME SHIFT:**
+- **Dec 9 (Wednesday) FOMC: 95–96% probability of +25bps hike** → 4.00–4.25%
+- September 2026 was first hike in 3+ years; December is second consecutive
+- October PCE: **3.8% YoY** (3-year high)
+- October CPI: +0.4% MoM, core CPI +0.3% (third consecutive month)
+- Inflation drivers: Hormuz energy costs, tariffs, AI spending
+- November CPI due Thursday 12/10 — forecast 3.8–4.1% headline
+
+**Oil / Energy:**
+- WTI: **$83–84/barrel** (12/4; down from $96 on 4/23)
+- Brent: **$91–93/barrel** (down from $105 on 4/23)
+- Despite Hormuz still restricted, oil declined ~14% from April peak
+- Demand concerns + partial route workarounds offsetting supply disruption
+
+---
+
+### Iran / Strait of Hormuz — Day 281
+
+- **Status: Restricted** — 8% of normal traffic (6.4 ships/day vs 84.8 pre-war)
+- Islamabad Memorandum (June 17, 2026) briefly reopened the strait — ceasefire frayed within days
+- **Iran's 7 conditions** for reopening still unmet
+- Five tankers recently hit, caught fire
+- Diplomacy stalled again
+- Iran foreign minister: proposal to reopen remains "on the table" but no progress
+- **US CIA assessment:** Iran's oil revenue runs out by end of year — strategic patience working
+- Trump exercising "strategic patience," not escalating
+
+**Oil Outlook:** Hormuz restrictions priced in. Partial workarounds (Cape of Good Hope routing) + reduced demand from rate hikes = oil sliding despite geopolitical risk. XLE thesis weakening.
+
+---
+
+### Key Events This Week (Dec 7–11)
+
+| Date | Event | Expected |
+|------|-------|----------|
+| Mon 12/7 | Toll Brothers earnings (after close) | — |
+| Tue 12/8 | Lululemon, Synopsys earnings (after close) | — |
+| **Wed 12/9** | **FOMC decision 2:00 PM ET** | **+25bps to 4.00–4.25%** |
+| **Wed 12/9** | **AVGO earnings (after close)** | Rev $34.9B; AI rev ~$21.7B; implied ±10% move |
+| Wed 12/9 | ADBE earnings (after close) | Rev $6.83B |
+| **Thu 12/10** | **November CPI** | Forecast 3.8–4.1% |
+| Thu 12/10 | COST earnings (after close) | Rev $74.7B |
+| Fri 12/11 | Fed speakers | — |
+
+**AVGO is the pivotal event** — AI semiconductor demand check. If revenue beat with strong AI guidance: potential momentum signal for semiconductor sector.
+
+---
+
+### Position Status Assessment (ESTIMATED — requires Alpaca verification)
+
+| Symbol | Entry | Last Known (4/23) | Estimated 12/4 | Unrealized P&L Est | Stop (GTC exp 7/22) | Status |
+|--------|-------|-------------------|----------------|--------------------|---------------------|--------|
+| XLE | $56.42 | $56.72 | **~$62.91** | **+$805 (+11.5%)** | $52.47 (EXPIRED) | LIKELY OPEN |
+| GLD | $435.66 | $433.43 | **~$346.91** | **-$1,221 (-20.4%)** | $405.17 (EXPIRED) | URGENT — AT MASSIVE LOSS |
+| XLV | $146.73 | $146.38 | Unknown | Unknown | $136.46 (EXPIRED) | VERIFY |
+
+**CRITICAL:** All GTC stop orders expired July 22, 2026. GLD fell well below $405.17 stop — position may still be open with ~20% loss. MUST verify via Alpaca and sell GLD immediately if open.
+
+---
+
+### Regime Assessment: LATE CYCLE (leaning Stress)
+
+| Signal | Value | Interpretation |
+|--------|-------|---------------|
+| VIX | 21.67 → 22.13 | Late Cycle (20–25), trending toward Stress |
+| S&P vs 200MA | Above, but rolling over | Late Cycle |
+| Fed policy | Hiking (4.00–4.25%) | Tightening = headwind |
+| PMI | Unknown | Need verification |
+| Yield curve | Likely flatter/inverted | Late Cycle |
+| Oil | $83–84 | Elevated but declining |
+| Tech | Selling off (NVDA/TSLA) | Momentum reversing |
+
+**VERDICT: LATE CYCLE.** Inflation entrenched (3.8% PCE). Fed hiking again. Tech rolling over. VIX elevated. NOT yet Stress (VIX < 25) but probability rising ahead of Fed decision. Strategy shift: **Value ↑, Momentum ↓, Quality ↑**.
+
+---
+
+### Trade Plan (12/7 Pre-Market)
+
+**IMMEDIATE — Before Market Open:**
+1. Verify Alpaca account positions via REST API
+2. If GLD open → SELL MARKET IMMEDIATELY (stop expired, now -20%)
+3. If XLV open → EVALUATE: if at loss > 7% from entry ($136.46), SELL
+4. XLE: Consider raising stop to protect gains (~$58.50 or trailing 10% = $56.62)
+
+**New Positions — HOLD for now:**
+- Do NOT add momentum plays before Fed decision Wednesday
+- Watch AVGO post-earnings Wednesday for AI semiconductor reentry signal
+- If VIX spikes above 25 post-Fed: add GLD hedge (wait for lower entry), XLV
+
+**Specific Orders for Manual Execution (Alpaca MCP unavailable):**
+```
+SELL GLD MARKET (all 13.772 shares) — IF STILL OPEN
+  Rationale: Stop expired 7/22, position down -20%, thesis broken (gold at $346 vs entry $435)
+
+CANCEL old stop orders if still active:
+  Order IDs: 71b7b3bf (XLV), 63cbc6a9 (XLE), f91b4932 (GLD)
+
+NEW STOP — XLE:
+  SELL 124 shares STOP at $58.50 (trailing ~7% from current $62.91)
+  Protects ~$2.08/share gain vs entry
+```
+
+---
+
 ## Session: Market Close Routine (2026-04-23)
 
 **Market Status:** Closed (4:00 PM ET 4/23)
