@@ -1,5 +1,99 @@
 # Research Log
 
+## Session: Pre-Market Routine (2026-12-08)
+
+**Market Status:** Pre-market (opens 9:30 AM ET)
+**Last Session:** 2026-04-23 (7.5-month gap — all GTC stop orders expired July 22)
+
+### Market Context (as of Dec 7 close / Dec 8 pre-market)
+- **S&P 500: 7,222.54 (-1.02% Monday)** — 3rd consecutive monthly decline; prior Friday fell 1.5%
+- **Nasdaq: 23,826.04 (-1.49%)** — tech-led selloff, Nvidia/Tesla dragging
+- **Dow: 50,420.61 (-0.67%)**
+- **VIX: ~18-20** (was ~18 on Dec 3, rising toward 20 threshold on AI fears)
+- **Oil: Brent ~$83 (live est.)** — down sharply from Oct 2026 peak of $115.11
+- **WTI: ~$75-78 estimated** — significant decline from Hormuz spike
+- **10Y Yield: rising** (Fed hiking, stagflation concerns)
+
+### Regime Assessment: LATE CYCLE (Borderline Stress)
+
+| Signal | Reading | Regime Implication |
+|--------|---------|-------------------|
+| VIX | ~18-20 (rising) | Late Cycle (approaching Stress >20) |
+| S&P trend | 3 monthly declines in a row | Bearish, Late Cycle |
+| Fed | Hiking +25bps Wed Dec 9 | Stagflation / Late Cycle |
+| Oil | Brent $83 (down from $115) | Demand slowdown, some relief |
+| Nvidia | Material weaknesses, CEO probe | AI confidence crisis |
+| Hormuz | Still disrupted, <10% pre-war | Persistent supply risk |
+| Tech | NVDA -13% in 2 days, TSLA fell | Momentum turning negative |
+
+**REGIME: LATE CYCLE. Strategy: Value ↑, Momentum ↓, Quality ↑.**
+
+### Key Events This Week
+1. **Dec 9 (Wednesday): Fed FOMC decision** — +25bps rate hike virtually certain. Market watching signal for 2027 path.
+2. **Dec 9 (Wednesday): Broadcom (AVGO) earnings after close** — AI semiconductor bellwether; covers 63.4% of combined market value reporting this week
+3. **Dec 10 (Thursday): Adobe earnings**
+4. **Dec 11 (Friday): Costco earnings**
+
+### Nvidia Crisis — AI Confidence Shakeout
+- **Dec 4-5**: Nvidia disclosed it would miss 10-Q deadline; found "material weaknesses" in internal controls
+- **Trigger**: Board investigation (opened Nov 8) into CEO Jensen Huang's relationship with former executive + potential US export control violations
+- **Prior reports invalidated**: Annual report and Q1/Q2 2026 10-Qs — PwC audit opinion withdrawn
+- **No restatement**: Company says no errors in published financial statements; only control process failures
+- **Stock**: NVDA -7.8% Friday Dec 5, -5.7% Monday Dec 7 = **-13% in 2 trading days**
+- **Market read**: AI optimism is now AI risk-off — tech faces multiple compression
+
+### Iran/Hormuz (November 2026 latest)
+- Strait still significantly disrupted — vessel traffic at <10% pre-war levels (Iranian estimate)
+- Nov 17 attack on ship killed a Jordanian crew member (attacks ongoing)
+- Iran's PGSA toll authority (created May 18, 2026) collects fees from vessels attempting transit
+- Trump dropped the 20% transit fee demand (July 2026)
+- Oil has fallen from $115 Brent (Oct 2026 peak) to ~$83 — demand destruction + partial normalization?
+- **XLE thesis partially intact but weakened by oil price decline**
+
+### Current Position Status (ESTIMATED — Alpaca MCP disconnected)
+**CRITICAL: All GTC stop-loss orders EXPIRED July 22, 2026. Positions are UNPROTECTED.**
+
+| Symbol | Entry | Est. Current | Est. P&L | Stop Status |
+|--------|-------|-------------|----------|-------------|
+| XLV | $146.73 | ~$181-189 | +$1,600-$2,000 est | EXPIRED 7/22 |
+| XLE | $56.42 | ~$55-57 | -$50 to +$80 | EXPIRED 7/22 |
+| GLD | $435.66 | unknown (est $500+) | potentially +$1,000+ | EXPIRED 7/22 |
+
+XLV basis: State Street page shows $189.65 on Nov 4, Schwab shows $181.30 on Oct 22. Significant profit.
+GLD basis: Gold elevated on geopolitical + inflation concerns; no Dec price found.
+XLE basis: Undated quotes show $55.36-$57.12; oil decline is a negative headwind.
+
+### Trade Plan (Dec 8 — Manual Execution)
+Since Alpaca MCP disconnected, these are MANUAL orders to execute:
+
+**PRIORITY 1 — RESET STOP LOSSES (All expired orders must be re-placed)**
+1. XLV SELL STOP 47 shares @ ~$170 (7% below estimated $182) — ORDER TYPE: GTC STOP
+2. XLE SELL STOP 124 shares @ ~$52 (7% below estimated $56) — ORDER TYPE: GTC STOP
+3. GLD SELL STOP 13 shares @ ~$465 (7% below estimated $500 est.) — VERIFY PRICE FIRST
+
+**PRIORITY 2 — CONSIDER TAKING PARTIAL PROFITS ON XLV**
+- XLV up ~27% from entry — in Late Cycle, locking in gains is prudent
+- Consider selling 20-25 of 47 shares at market (~$183 est.) → free up ~$4,500 cash
+- Leave remaining 22-25 shares to run with tight stop at $170
+
+**PRIORITY 3 — HOLD XLE AND GLD**
+- XLE: Oil still disrupted by Hormuz, hold with new stop
+- GLD: Safe haven bid remains, hold with new stop
+
+**PRIORITY 4 — NO NEW TRADES until Fed + Broadcom clarity**
+- Fed hike Wednesday: If hawkish signal for 2027 → more downside risk → add defensive
+- Broadcom Wednesday: If miss → AI sector in trouble → consider SOXS or tech puts
+- Broadcom beat: Would stabilize tech, possible bounce trade in AI names
+
+### New Trade Candidates
+**NONE until Wednesday clarity.** Watching:
+- **AVGO (Broadcom)**: Wednesday earnings — AI chip revenue focus. Beat = tech stabilizes, miss = tech rout
+- **TLT (20Y Treasury ETF)**: If Fed signals cuts in 2027, bonds rally. Watch Wednesday signal.
+- **XLU (Utilities)**: Defensive, benefits from rate pause. Add if Fed turns dovish.
+- **NVDA short**: Already down 13%, risk/reward unclear. Wait for 10-Q filing (due Dec 9) first.
+
+---
+
 ## Session: Market Close Routine (2026-04-23)
 
 **Market Status:** Closed (4:00 PM ET 4/23)

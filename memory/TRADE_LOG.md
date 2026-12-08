@@ -67,3 +67,44 @@
 | GLD | $435.66 | $433.43 | -$30.77 | -0.42% | $405.17 | -6.52% |
 
 **All positions well above stops. No exits triggered.**
+
+---
+
+## ⚠️ CRITICAL: GTC Orders Expired July 22, 2026
+
+All 3 stop-loss orders (71b7b3bf, 63cbc6a9, f91b4932) expired on July 22, 2026 as set.
+Positions are OPEN but UNPROTECTED since July 22. 7.5-month gap in sessions.
+
+---
+
+## Orders Planned: 2026-12-08 Pre-Market (Late Cycle Regime)
+**ALPACA MCP DISCONNECTED — Manual execution required.**
+
+### PRIORITY 1: Reset Stop-Losses (URGENT — verify current prices first)
+| # | Symbol | Side | Qty | Type | Target Stop | Rationale |
+|---|--------|------|-----|------|-------------|-----------|
+| 7 | XLV | SELL | 47 | GTC STOP | ~$170 (7% below est $183) | Protect gains, XLV up ~27% |
+| 8 | XLE | SELL | 124 | GTC STOP | ~$52 (7% below est $56) | Near original; oil declining |
+| 9 | GLD | SELL | 13 | GTC STOP | 7% below actual current price | Verify price via Alpaca first |
+
+### PRIORITY 2: Consider Partial XLV Trim
+| # | Symbol | Side | Qty | Type | Price | Rationale |
+|---|--------|------|-----|------|-------|-----------|
+| 10 | XLV | SELL | 23 | MARKET | ~$183 est | Take 50% profits in Late Cycle; keep 24 shares running |
+
+**Decision on Order 10**: Execute if XLV opens above $178. Skip if already fell to stops.
+**Signal**: XLV +27% in Late Cycle = prudent to bank partial gains before Fed hike volatility.
+**Risk**: XLV could continue higher if healthcare outperforms; losing upside on 23 shares.
+**Source**: Web research XLV est $183; Schwab Oct 22 $181.30, State Street Nov 4 $189.65.
+
+### PRIORITY 3: Hold XLE, GLD — No New Positions
+- **NO new momentum/tech trades** — NVDA scandal, Fed hiking, S&P declining
+- **NO Broadcom trade** until earnings Wednesday — binary event risk
+- Wait for Fed signal Wednesday → then reassess full regime + position sizing
+
+### Position Performance Summary (12/8 Estimated)
+| Symbol | Entry | Est. Current | Est. P&L | Est. P&L % | Stop Status |
+|--------|-------|-------------|---------|-----------|-------------|
+| XLV | $146.73 | ~$183 | +$1,732 | +24.7% | EXPIRED |
+| XLE | $56.42 | ~$56 | -$52 | -0.7% | EXPIRED |
+| GLD | $435.66 | unknown (~$510 est) | +$1,033 est | +17% est | EXPIRED |

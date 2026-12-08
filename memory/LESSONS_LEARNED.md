@@ -46,6 +46,22 @@
 
 ---
 
+## Session: 2026-12-08 (Pre-Market — 7.5 month gap)
+
+19. **GTC orders expire.** All 3 stop-loss orders expired July 22, 2026 as set. 7.5 months without a session = unprotected positions for 5 months. ALWAYS set order expiry longer, or use a monitoring system to renew them.
+
+20. **Defensive positioning turned into outperformance.** XLV (healthcare, entry $146.73 on 4/22 Stress regime) is now estimated ~$183 (+25%). The defensive trade designed for Stress ended up being right for the following Late Cycle period too. Healthcare outperformed tech through 2026.
+
+21. **Oil peaks and reverses fast.** Brent was $115 in October 2026 (Hormuz escalation), now est. ~$83 (-28% from peak). XLE which was bought as an oil play has given back all gains. The binary Hormuz resolution risk flagged in LESSONS_LEARNED #17 played out — oil crashed even without full Hormuz reopening.
+
+22. **AI theme faces regime change.** Nvidia's governance scandal (CEO investigation, material weaknesses) caused -13% in 2 days. AI was the dominant theme April-November 2026. December 2026 marks an AI confidence shakeout. Fed hiking + AI doubts = tech multiple compression.
+
+23. **Never let sessions go 7+ months without checks.** 7.5-month gap means: orders expired, regime changed (Risk-On → Late Cycle), major macro events missed (Hormuz oil peak+reversal, Fed pivot to hiking, Nvidia scandal), and we're flying blind on actual prices.
+
+24. **Paper trading positions don't expire.** Even though stops expired, the underlying positions (XLV, XLE, GLD) stayed open for 7.5 months. The XLV position quietly became a ~27% winner just by being left alone.
+
+25. **Stagflation regime is rare but possible.** Fed resumed hiking in September 2026 after S&P at record highs. Market (S&P 7,200+, Dow 50,000+) with Fed hiking = late cycle. Watch for PMI deterioration + VIX >25 to signal full Stress.
+
 ## Rules
 - Document what worked and what didn't
 - Note any patterns observed across sessions
