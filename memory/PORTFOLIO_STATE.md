@@ -1,5 +1,23 @@
 # Portfolio State
 
+**Last Updated:** 2026-12-09 Pre-Market Routine
+
+## ⚠️ CRITICAL: 229-DAY GAP — POSITION STATUS UNVERIFIED
+- **Last confirmed data:** 2026-04-23 (Market Close Routine)
+- **Current date:** 2026-12-09 (229 days since last session)
+- **CRONs:** Expired after 7 days — agent was dormant July–December
+- **Alpaca API:** Blocked in this session — cannot confirm live account state
+- **Stop-loss orders:** Were GTC set to expire July 22, 2026 — now expired
+
+## ⚠️ MANUAL ACTION REQUIRED
+**Go to https://app.alpaca.markets and verify:**
+1. Current positions (XLV, XLE, GLD still open?)
+2. Any stop-loss executions between April 23 and July 22
+3. Current account value and cash
+4. Any open orders
+
+---
+
 **Last Updated:** 2026-04-23 Market Close Routine (Session 2)
 
 ## Account Overview

@@ -58,6 +58,20 @@
 
 ---
 
+## ⚠️ POSITION STATUS UNKNOWN — Dec 9, 2026
+
+**229 days since last session. CRONs expired. Alpaca access blocked in this session.**
+
+| Symbol | Last Known State | Entry | Last Known Price | Stop (Expired 7/22) | Current Price (est.) | Status |
+|--------|-----------------|-------|-----------------|---------------------|---------------------|--------|
+| XLV | LONG 47.707 | $146.73 | $146.38 (4/23) | $136.46 | ~$185.38 (12/4) | ✅ Likely open, +26.3% |
+| XLE | LONG 124.076 | $56.42 | $56.72 (4/23) | $52.47 | Unknown | ✅ Likely open (Hormuz thesis) |
+| GLD | LONG 13.772 | $435.66 | $433.43 (4/23) | $405.17 | ~$346.91 (12/4) | 🚨 ALERT — below stop, may have been sold or is deeply underwater |
+
+**MANUAL ACTION: Verify on Alpaca.markets before next trade.**
+
+---
+
 ## Position Performance Summary (4/23 Close)
 
 | Symbol | Entry | Current | Total P&L | Day P&L | Stop | Distance to Stop |

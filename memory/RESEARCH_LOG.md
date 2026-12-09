@@ -1,5 +1,81 @@
 # Research Log
 
+## Session: Pre-Market Routine (2026-12-09)
+
+**⚠️ CONTEXT WARNING:** Last session was 2026-04-23. Agent was dormant ~229 days. CRONs expired after 7 days. Actual portfolio positions UNVERIFIED (Alpaca REST blocked by auto-mode). All position estimates based on April 23 state + known price movements.
+
+**Market Status:** Pre-Market (opens 9:30 AM ET 12/9/2026)
+
+### TODAY's DOMINANT EVENT: FOMC Rate Decision 2:00 PM ET
+- **Expected:** +25bps hike → target range 4.00%–4.25% (from 3.75%–4.00%)
+- **Chair Warsh press conference:** 2:30 PM ET — tone/dot-plot are the real signal
+- **Options pricing:** ~1.0% S&P move today, ~1.7% by Friday
+- **If hawkish surprise (+50bps or more hikes signaled):** VIX spike, Stress regime
+- **If dovish/neutral (hike + pause signal):** VIX compression, potential Risk-On shift
+
+### Regime Assessment: LATE CYCLE (Borderline Stress)
+- **VIX:** 21.83 (closed Tuesday Dec 8, down 6.15% from Monday close)
+  - Late-November VIX spike to 40 (highest since April 2025 tariff crisis) — now recovering
+  - Above 20 threshold = Late Cycle, not Risk-On
+  - One-day VIX at 20.45 pre-decision
+- **Regime Signal:** LATE CYCLE → watch for FOMC-driven regime flip
+  - Hawkish surprise → Stress (VIX >25)
+  - Dovish surprise → Risk-On (VIX <20)
+  - Expected hike priced in → Late Cycle holds
+
+### Iran/Hormuz — CRISIS PERSISTS (7+ months)
+- **Dec 6, 2026:** IRGC Navy Chief Rear Admiral Ali Ozmaei: "Strait of Hormuz EFFECTIVELY CLOSED"
+  - Vessel traffic described as grinding to a halt
+  - Attacks intensifying through December 4 (Al Jazeera)
+- **US position:** Naval blockade on Iranian ports continues, contests Iran's closure claims
+- **Peace talks:** Still deadlocked — US-Iran talks described as "in deadlock" (Aug 2026)
+  - Iran/Oman joint navigation corridor discussed Aug-Sep 2026 — no breakthrough
+  - Iran: strait stays closed until US meets conditions
+- **Iraq:** Reporting direct economic losses from sustained disruption
+- **European officials:** Calling for end to conflict
+- **Oil impact:** Brent ~$94 (Sep 2026), sustained disruption. Original April oil thesis still intact.
+
+### S&P 500 & Market Context
+- VIX recovered from 40 (late Nov) to 21.83 — significant de-risking in 2 weeks
+- S&P 500 futures (pre-market): insufficient data — standard sources didn't have Dec 9 specific figures
+- Late-November VIX spike to 40 suggests there was a significant market stress event
+
+### Key Earnings This Week (Dec 7–11)
+- **Broadcom (AVGO):** Reporting this week (Q4 FY2026)
+  - Q3 FY2026 guidance: $34.8B revenue (+93% YoY), AI rev $21.7B (+236% YoY)
+  - Q3 actual: $29.6B, +86% YoY; AI rev $16.7B, +221% YoY
+  - If Q4 meets guidance → massive positive catalyst for semis/tech
+- **Adobe, Synopsys, Costco:** Also reporting this week
+- **Fed rate decision:** 2pm ET today (see above)
+
+### ETF Price Estimates (Dec 4, 2026 — 5 days ago)
+| ETF | Last Known Price | Entry Price | Change vs Entry |
+|-----|-----------------|-------------|----------------|
+| XLV | $185.38 | $146.73 | +26.3% ✅ |
+| GLD | $346.91 | $435.66 | **-20.4% 🚨 (BELOW STOP $405.17)** |
+| XLE | Unknown | $56.42 | Unknown (Hormuz thesis intact ✅) |
+
+### Critical Position Alert: GLD
+- **GLD STOP-LOSS WAS $405.17** (GTC, placed April 23, expire July 22, 2026)
+- **GLD current price (~$346.91):** 20.4% BELOW entry — far below the stop
+- **Two scenarios:**
+  1. **Stop triggered before expiry (before July 22):** GLD sold at ~$405.17, locked in -7% loss ($420 loss on $6K position)
+  2. **Stop expired July 22 without trigger, then GLD crashed:** Position still open with ~$1,225 paper loss
+- **ACTION REQUIRED:** Verify GLD position on Alpaca IMMEDIATELY
+
+### Trade Plan for Dec 9 — HOLD + VERIFY
+**DO NOT trade new positions before 2pm FOMC decision.**
+1. **VERIFY POSITIONS:** Manual Alpaca check needed (automated access blocked)
+2. **GLD:** If still open → evaluate whether to exit (down 20%) or hold (gold may rally if FOMC dovish)
+3. **XLV:** Strong unrealized gain (+26.3%) — monitor for stop upgrade from $136.46
+4. **XLE:** Hormuz thesis intact — maintain
+5. **Post-FOMC (after 2pm):**
+   - Hawkish → trim XLV, hold XLE, consider small defensive add
+   - Dovish/neutral → consider adding tech/momentum (XLK or QQQ) with 10% position
+6. **AVGO earnings:** If strong beat → tech sector momentum play viable
+
+---
+
 ## Session: Market Close Routine (2026-04-23)
 
 **Market Status:** Closed (4:00 PM ET 4/23)
