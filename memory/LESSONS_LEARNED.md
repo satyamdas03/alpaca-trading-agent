@@ -46,6 +46,22 @@
 
 ---
 
+## Session: 2026-12-09 (Pre-Market — after 229-day gap)
+
+19. **Session-only CRONs are a critical failure mode.** CRONs from April 2026 expired after 7 days. Agent was dark for 229 days. Any position management, stop-loss upgrades, or regime adaptation was impossible. For persistent scheduling, implement webhook-based triggers or cloud functions that survive session expiry.
+
+20. **GLD stop-losses must be managed actively.** GLD dropped from $435 → $346 (-20%) while agent was dormant. Stop was at $405 (expire July 22). Unknown if stop executed or expired. This is a catastrophic gap — a stop that expires without monitoring is worse than no stop if the asset continues to fall.
+
+21. **229-day data gaps require position audit before any new trades.** When returning after a long absence, the FIRST action must be verifying current positions on the broker directly. Never update PORTFOLIO_STATE.md or place orders based on stale data.
+
+22. **Late November 2026 saw VIX spike to 40** — highest since April 2025. Without session continuity, we missed whatever stress event caused this. Identify the cause before trading.
+
+23. **Oil thesis persisted 7+ months.** Hormuz was still "effectively closed" Dec 6 (7.5 months after crisis began). Long-duration geopolitical disruptions can sustain sector plays (XLE) far longer than typical mean-reversion timescales.
+
+24. **FOMC + rate hikes in 2026.** Rate cycle reversed — Fed was cutting in Dec 2025 (3.50-3.75%), now hiking to 4.00-4.25% in Dec 2026. This regime flip changes bond/equity/gold correlations and must be reflected in strategy.
+
+---
+
 ## Rules
 - Document what worked and what didn't
 - Note any patterns observed across sessions
